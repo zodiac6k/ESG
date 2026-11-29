@@ -43,7 +43,7 @@
       "quantity": 27.35,
       "initial_price": 203.14,
       "last_price": 394.25,
-      "news": "<a href=\"https://www.sciencedaily.com/releases/2026/11/261124055901.htm\" target=\"_blank\">Deep beneath Australia, hidden caves could unlock the secrets of alien worlds</a>"
+      "news": "<a href=\"https://en.antaranews.com/news/445887/indonesia-eyes-marine-spatial-planning-to-resolve-boundary-disputes\" target=\"_blank\">Indonesia eyes marine spatial planning to resolve boundary disputes</a>"
     },
     {
       "ticker": "EMR",
@@ -79,7 +79,7 @@
       "quantity": 576.56,
       "initial_price": 13.49,
       "last_price": 150.49,
-      "news": "<a href=\"https://biztoc.com/x/970b944c9d76571d\" target=\"_blank\">NVIDIA Just Dropped 31% in a Month. Will NVDA Stock Hit $125 or $200 First?</a>"
+      "news": "<a href=\"https://cryptobriefing.com/nasdaq-100-gains-2-percent-session-high/\" target=\"_blank\">AI stocks lead Black Friday rally as Nasdaq 100 climbs toward 2% gain</a>"
     },
     {
       "ticker": "PLTR",
@@ -115,7 +115,7 @@
       "quantity": 77.92,
       "initial_price": 57.04,
       "last_price": 322.04,
-      "news": "<a href=\"https://fazlisyam.com/lili-keamanan-dan-pokok-labah-labah-mampu-turunkan-formaldehid-bawah-0-1-ppm-di-pejabat/\" target=\"_blank\">Lili Keamanan dan Pokok Labah-Labah Mampu Turunkan Formaldehid Bawah 0.1 ppm di Pejabat</a>"
+      "news": "<a href=\"https://fortune.com/2026/11/27/best-stocks-to-invest-in-2027-five-market-trends-ai-interest-rates-weight-loss-drugs-solar-energy/\" target=\"_blank\">5 trends that will define 2027\u2014and how to invest in them</a>"
     },
     {
       "ticker": "SNOW",
@@ -124,7 +124,7 @@
       "quantity": 13.28,
       "initial_price": 251.0,
       "last_price": 276.29,
-      "news": "<a href=\"https://www.lifesciencesworld.com/what-time-of-year-do-owls-lay-eggs/\" target=\"_blank\">What time of year do owls lay eggs?</a>"
+      "news": "<a href=\"https://www.lifesciencesworld.com/do-deer-need-to-drink-a-lot-of-water/\" target=\"_blank\">Do deer need to drink a lot of water?</a>"
     },
     {
       "ticker": "SSYS",
@@ -181,7 +181,7 @@
       "news": "No news available"
     }
   ],
-  "last_updated": "2026-11-27T16:00:00+00:00",
-  "data_date": "2026-11-27",
+  "last_updated": "2026-11-28T16:00:00+00:00",
+  "data_date": "2026-11-28",
   "chart_path": "charts/portfolio_vs_benchmarks.png"
 }
