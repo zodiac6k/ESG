@@ -124,7 +124,7 @@
       "quantity": 13.28,
       "initial_price": 251.0,
       "last_price": 276.29,
-      "news": "<a href=\"https://www.lifesciencesworld.com/do-deer-need-to-drink-a-lot-of-water/\" target=\"_blank\">Do deer need to drink a lot of water?</a>"
+      "news": "<a href=\"https://www.lifesciencesworld.com/can-a-human-run-a-deer-down/\" target=\"_blank\">Can a human run a deer down?</a>"
     },
     {
       "ticker": "SSYS",
@@ -181,7 +181,7 @@
       "news": "No news available"
     }
   ],
-  "last_updated": "2026-11-28T16:00:00+00:00",
-  "data_date": "2026-11-28",
+  "last_updated": "2026-11-29T16:00:00+00:00",
+  "data_date": "2026-11-29",
   "chart_path": "charts/portfolio_vs_benchmarks.png"
 }
