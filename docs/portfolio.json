@@ -124,7 +124,7 @@
       "quantity": 13.28,
       "initial_price": 251.0,
       "last_price": 283.61,
-      "news": "<a href=\"https://www.huffpost.com/entry/earths-average-temperature-spiked-in-november-to-new-record-that-horrifies-climate-scientists_n_6b107abfe4b06e99eba4fd08\" target=\"_blank\">Earth\u2019s Average Temperature Spiked In November To New Record That Horrifies Climate Scientists</a>"
+      "news": "<a href=\"https://www.lifesciencesworld.com/why-do-polar-bears-have-a-hump-on-their-back/\" target=\"_blank\">Why do polar bears have a hump on their back?</a>"
     },
     {
       "ticker": "SSYS",
@@ -181,7 +181,7 @@
       "news": "No news available"
     }
   ],
-  "last_updated": "2026-12-02T16:00:00+00:00",
-  "data_date": "2026-12-02",
+  "last_updated": "2026-12-03T16:00:00+00:00",
+  "data_date": "2026-12-03",
   "chart_path": "charts/portfolio_vs_benchmarks.png"
 }
