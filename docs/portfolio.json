@@ -19,19 +19,19 @@
   },
   "metrics": {
     "Portfolio": {
-      "Total Return": "92.17%",
-      "CAGR": "24.33%",
+      "Total Return": "86.12%",
+      "CAGR": "23.01%",
       "Max Drawdown": "-38.34%",
-      "Sharpe Ratio": "0.62"
+      "Sharpe Ratio": "0.60"
     },
     "QQQ": {
-      "Total Return": "72.19%",
-      "CAGR": "19.86%",
+      "Total Return": "67.65%",
+      "CAGR": "18.80%",
       "Max Drawdown": "-33.97%"
     },
     "SPY": {
-      "Total Return": "64.86%",
-      "CAGR": "18.13%",
+      "Total Return": "62.38%",
+      "CAGR": "17.54%",
       "Max Drawdown": "-24.47%"
     }
   },
@@ -42,7 +42,7 @@
       "weight": "5.56%",
       "quantity": 27.35,
       "initial_price": 203.14,
-      "last_price": 406.93,
+      "last_price": 402.62,
       "news": "<a href=\"https://www.thewrap.com/industry-news/awards/indie-spirit-award-nominations-2027/\" target=\"_blank\">\u2018Your Mother\u2026,\u2019 \u2018Queen at Sea\u2019 Top Indie Spirit Award Nominations (Complete List)</a>"
     },
     {
@@ -51,7 +51,7 @@
       "weight": "4.44%",
       "quantity": 75.09,
       "initial_price": 59.19,
-      "last_price": 169.5,
+      "last_price": 166.98,
       "news": "<a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0361993\" target=\"_blank\">Ambient temperature and cancer risk: A global ecological inquiry across 155 countries</a>"
     },
     {
@@ -60,8 +60,8 @@
       "weight": "4.44%",
       "quantity": 29.71,
       "initial_price": 149.62,
-      "last_price": 237.32,
-      "news": "<a href=\"https://punchng.com/women-seek-gender-specific-political-party/\" target=\"_blank\">Women seek gender-specific political party</a>"
+      "last_price": 232.74,
+      "news": "<a href=\"https://www.dailymail.com/news/article-16343487/Twelve-dogs-seven-puppies-rescued-squalid-hellhole.html\" target=\"_blank\">Twelve dogs and seven puppies are rescued from 'squalid hellhole' that left council staff 'throwing up'</a>"
     },
     {
       "ticker": "MSFT",
@@ -69,7 +69,7 @@
       "weight": "7.78%",
       "quantity": 38.5,
       "initial_price": 202.0,
-      "last_price": 467.11,
+      "last_price": 450.0,
       "news": "<a href=\"https://www.dailymail.com/yourmoney/article-16310061/wall-street-ai-stock-market-opportunity-investing.html\" target=\"_blank\">Stock market bloodbath sparks panic... but Wall Street gurus reveal golden 'opportunity' for investors - and the subtle signal that everyone's missed</a>"
     },
     {
@@ -78,7 +78,7 @@
       "weight": "7.78%",
       "quantity": 576.56,
       "initial_price": 13.49,
-      "last_price": 150.57,
+      "last_price": 138.81,
       "news": "<a href=\"https://biztoc.com/x/395fbe87b47b331a\" target=\"_blank\">No One Cares If Nvidia Gets Downgraded</a>"
     },
     {
@@ -87,7 +87,7 @@
       "weight": "4.44%",
       "quantity": 467.84,
       "initial_price": 9.5,
-      "last_price": 181.77,
+      "last_price": 177.92,
       "news": "No news available"
     },
     {
@@ -96,7 +96,7 @@
       "weight": "4.44%",
       "quantity": 32.37,
       "initial_price": 137.32,
-      "last_price": 271.62,
+      "last_price": 267.31,
       "news": "No news available"
     },
     {
@@ -105,7 +105,7 @@
       "weight": "3.33%",
       "quantity": 54.05,
       "initial_price": 61.67,
-      "last_price": 51.63,
+      "last_price": 49.99,
       "news": "No news available"
     },
     {
@@ -114,7 +114,7 @@
       "weight": "4.44%",
       "quantity": 77.92,
       "initial_price": 57.04,
-      "last_price": 344.08,
+      "last_price": 321.6,
       "news": "<a href=\"https://fortune.com/2026/11/27/best-stocks-to-invest-in-2027-five-market-trends-ai-interest-rates-weight-loss-drugs-solar-energy/\" target=\"_blank\">5 trends that will define 2027\u2014and how to invest in them</a>"
     },
     {
@@ -123,8 +123,8 @@
       "weight": "3.33%",
       "quantity": 13.28,
       "initial_price": 251.0,
-      "last_price": 283.61,
-      "news": "<a href=\"https://www.lifesciencesworld.com/why-do-polar-bears-have-a-hump-on-their-back/\" target=\"_blank\">Why do polar bears have a hump on their back?</a>"
+      "last_price": 293.19,
+      "news": "<a href=\"https://en.protothema.gr/2026/12/04/european-ministers-central-bankers-and-business-leaders-at-newmoney-k-m-from-chania-to-the-gulf-the-chiefs-terms-of-office-moving-house-at-ellinikon/\" target=\"_blank\">European ministers, central bankers and business leaders at newmoney, K.M. from Chania to the Gulf, the chiefs\u2019 terms of office, moving house at Ellinikon ///</a>"
     },
     {
       "ticker": "SSYS",
@@ -132,7 +132,7 @@
       "weight": "3.33%",
       "quantity": 267.31,
       "initial_price": 12.47,
-      "last_price": 5.42,
+      "last_price": 5.26,
       "news": "No news available"
     },
     {
@@ -141,8 +141,8 @@
       "weight": "2.22%",
       "quantity": 452.59,
       "initial_price": 4.91,
-      "last_price": 1.39,
-      "news": "No news available"
+      "last_price": 1.31,
+      "news": "<a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364110\" target=\"_blank\">Associations between adherence to infant feeding guidelines and asthma medication dispensing in early childhood: A nationwide cohort study</a>"
     },
     {
       "ticker": "ROBO",
@@ -150,7 +150,7 @@
       "weight": "16.67%",
       "quantity": 349.31,
       "initial_price": 47.71,
-      "last_price": 70.92,
+      "last_price": 69.27,
       "news": "<a href=\"https://comicbook.com/gaming/news/fo76-fallout-76-update-season-27-world-pets-patch-notes/\" target=\"_blank\">New Fallout 76 Update Released to Begin Season 27, Full List of Changes Revealed</a>"
     },
     {
@@ -159,7 +159,7 @@
       "weight": "11.11%",
       "quantity": 113.92,
       "initial_price": 97.53,
-      "last_price": 147.3,
+      "last_price": 137.6,
       "news": "No news available"
     },
     {
@@ -168,7 +168,7 @@
       "weight": "11.11%",
       "quantity": 155.38,
       "initial_price": 71.51,
-      "last_price": 162.19,
+      "last_price": 159.82,
       "news": "<a href=\"https://biztoc.com/x/faa1d28fc00cd057\" target=\"_blank\">ESGU Trailed IVV by $26,370 on $300,000 Over Five Years. Its ESG Tilts Are Part of the Reason</a>"
     },
     {
@@ -177,11 +177,11 @@
       "weight": "5.56%",
       "quantity": 320.03,
       "initial_price": 17.36,
-      "last_price": 15.42,
+      "last_price": 15.17,
       "news": "No news available"
     }
   ],
-  "last_updated": "2026-12-03T16:00:00+00:00",
-  "data_date": "2026-12-03",
+  "last_updated": "2026-12-04T16:00:00+00:00",
+  "data_date": "2026-12-04",
   "chart_path": "charts/portfolio_vs_benchmarks.png"
 }
