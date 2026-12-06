@@ -52,7 +52,7 @@
       "quantity": 75.09,
       "initial_price": 59.19,
       "last_price": 166.98,
-      "news": "<a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0361993\" target=\"_blank\">Ambient temperature and cancer risk: A global ecological inquiry across 155 countries</a>"
+      "news": "<a href=\"https://www.gh.org.au/news/2026/grampians-health-and-st-vincents-partner-to-connect-regional-and-metropolitan-care/\" target=\"_blank\">Grampians Health and St Vincent's partner to connect regional and metropolitan care</a>"
     },
     {
       "ticker": "HON",
@@ -61,7 +61,7 @@
       "quantity": 29.71,
       "initial_price": 149.62,
       "last_price": 232.74,
-      "news": "<a href=\"https://www.dailymail.com/news/article-16343487/Twelve-dogs-seven-puppies-rescued-squalid-hellhole.html\" target=\"_blank\">Twelve dogs and seven puppies are rescued from 'squalid hellhole' that left council staff 'throwing up'</a>"
+      "news": "<a href=\"https://www.channelnewsasia.com/singapore/president-tharman-oman-state-visit-6606426\" target=\"_blank\">President Tharman to make state visit to Oman from Dec 6 to 8</a>"
     },
     {
       "ticker": "MSFT",
@@ -124,7 +124,7 @@
       "quantity": 13.28,
       "initial_price": 251.0,
       "last_price": 293.19,
-      "news": "<a href=\"https://en.protothema.gr/2026/12/04/european-ministers-central-bankers-and-business-leaders-at-newmoney-k-m-from-chania-to-the-gulf-the-chiefs-terms-of-office-moving-house-at-ellinikon/\" target=\"_blank\">European ministers, central bankers and business leaders at newmoney, K.M. from Chania to the Gulf, the chiefs\u2019 terms of office, moving house at Ellinikon ///</a>"
+      "news": "<a href=\"https://www.outdoorlife.com/survival/bear-attacks-surge-in-2026/\" target=\"_blank\">Bear Attacks Have Spiked and Bear Spray Often Fails, According to This New Database</a>"
     },
     {
       "ticker": "SSYS",
@@ -181,7 +181,7 @@
       "news": "No news available"
     }
   ],
-  "last_updated": "2026-12-04T16:00:00+00:00",
-  "data_date": "2026-12-04",
+  "last_updated": "2026-12-05T16:00:00+00:00",
+  "data_date": "2026-12-05",
   "chart_path": "charts/portfolio_vs_benchmarks.png"
 }
