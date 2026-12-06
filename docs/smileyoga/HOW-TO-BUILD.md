@@ -10,7 +10,7 @@ A website is a set of **text files** that a browser reads.
 
 | File | What it does | Real-life comparison |
 |---|---|---|
-| `index.html` | The **content**: headings, paragraphs, buttons | The bricks and rooms of a house |
+| `index.html`, `about.html`, `deskasana.html`, `classes.html`, `updates.html`, `contact.html` | The **content**: one file per page | The rooms of a house |
 | `style.css` | The **look**: colours, fonts, spacing | The paint and furniture |
 | `site.js` | The **behaviour**: phone menu button, fade-in effect | The light switches |
 | `updates.js` | Reads the daily notes and shows them as cards | The electricity |
@@ -53,29 +53,32 @@ A website is a set of **text files** that a browser reads.
 
 Every tag that opens must close: `<p>` … `</p>`.
 
-### Step 3: Turn Asha's documents into sections
-We use two sources: the **CV** (who Asha is) and the **Workshop Proposal** (what she offers). Each heading becomes its own `<section>`:
+### Step 3: Turn Asha's documents into pages
+We use two sources: the **CV** (who Asha is) and the **Workshop Proposal** (what she offers). Each topic gets its own page:
 
-| Source | Heading in the source | Website section | `id` |
-|---|---|---|---|
-| Proposal | Executive Summary | Hero (first screen) | `home` |
-| CV | Profile + Experience + Certifications + Education | About Asha | `about` |
-| CV | Experience (what she teaches) | Services | `services` |
-| Proposal | Benefits + 60-Min Agenda + Postures + Organiser Guidelines | Workshop | `workshop` |
-| *(new)* | – | Daily Updates | `updates` |
-| CV | Contact line | Contact | `contact` |
+| Source | Topic in the source | Website page |
+|---|---|---|
+| Proposal | Executive Summary | `index.html` (Home) |
+| CV | Profile, Experience, Certifications | `about.html` |
+| Proposal | Benefits, 60-min Agenda, Postures, Organiser Guidelines | `deskasana.html` |
+| CV | What she teaches | `classes.html` |
+| *(new)* | Daily notes | `updates.html` |
+| CV | Contact line | `contact.html` |
 
 **Rule for a public website:** only copy what helps a visitor. Leave out home address, family details and old unrelated jobs.
 
+**Why several pages?** Each page has its own link to share. For example, send HR teams straight to `deskasana.html`.
+
 ### Step 4: Add the menu
-Links that start with `#` jump to a section on the same page:
+Links point to the other page files:
 ```html
 <nav>
-  <a href="#about">About</a>
-  <a href="#updates">Daily Updates</a>
-  <a href="#contact">Contact</a>
+  <a href="about.html">About</a>
+  <a href="deskasana.html">Deskasana</a>
+  <a href="updates.html">Updates</a>
 </nav>
 ```
+The menu and footer are **copied on every page**. If you change the menu, change it in all 6 page files.
 
 ### Step 5: Add contact links that *do* something
 ```html
