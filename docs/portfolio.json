@@ -19,19 +19,19 @@
   },
   "metrics": {
     "Portfolio": {
-      "Total Return": "80.97%",
-      "CAGR": "21.86%",
+      "Total Return": "82.99%",
+      "CAGR": "22.31%",
       "Max Drawdown": "-38.34%",
-      "Sharpe Ratio": "0.57"
+      "Sharpe Ratio": "0.58"
     },
     "QQQ": {
-      "Total Return": "65.02%",
-      "CAGR": "18.17%",
+      "Total Return": "66.45%",
+      "CAGR": "18.51%",
       "Max Drawdown": "-33.97%"
     },
     "SPY": {
-      "Total Return": "60.83%",
-      "CAGR": "17.16%",
+      "Total Return": "61.55%",
+      "CAGR": "17.34%",
       "Max Drawdown": "-24.47%"
     }
   },
@@ -42,7 +42,7 @@
       "weight": "5.56%",
       "quantity": 27.35,
       "initial_price": 203.14,
-      "last_price": 390.82,
+      "last_price": 394.23,
       "news": "<a href=\"https://www.thewrap.com/industry-news/awards/indie-spirit-award-nominations-2027/\" target=\"_blank\">\u2018Your Mother\u2026,\u2019 \u2018Queen at Sea\u2019 Top Indie Spirit Award Nominations (Complete List)</a>"
     },
     {
@@ -51,8 +51,8 @@
       "weight": "4.44%",
       "quantity": 75.09,
       "initial_price": 59.19,
-      "last_price": 163.09,
-      "news": "<a href=\"https://www.gh.org.au/news/2026/grampians-health-and-st-vincents-partner-to-connect-regional-and-metropolitan-care/\" target=\"_blank\">Grampians Health and St Vincent's partner to connect regional and metropolitan care</a>"
+      "last_price": 161.98,
+      "news": "<a href=\"https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/\" target=\"_blank\">How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore</a>"
     },
     {
       "ticker": "HON",
@@ -60,8 +60,8 @@
       "weight": "4.44%",
       "quantity": 29.71,
       "initial_price": 149.62,
-      "last_price": 230.25,
-      "news": "<a href=\"https://lithub.com/100-notable-small-press-books-of-2026/\" target=\"_blank\">100 Notable Small Press Books of 2026</a>"
+      "last_price": 231.7,
+      "news": "<a href=\"https://punchng.com/yahaya-describes-gombe-creative-industry-as-platform-for-youth-empowerment/\" target=\"_blank\">Yahaya describes Gombe creative industry as platform for youth empowerment</a>"
     },
     {
       "ticker": "MSFT",
@@ -69,8 +69,8 @@
       "weight": "7.78%",
       "quantity": 38.5,
       "initial_price": 202.0,
-      "last_price": 458.57,
-      "news": "<a href=\"https://www.dailymail.com/yourmoney/article-16310061/wall-street-ai-stock-market-opportunity-investing.html\" target=\"_blank\">Stock market bloodbath sparks panic... but Wall Street gurus reveal golden 'opportunity' for investors - and the subtle signal that everyone's missed</a>"
+      "last_price": 476.88,
+      "news": "<a href=\"https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html\" target=\"_blank\">Wall Street's new overnight trading helped Nvidia claw back nearly $80 billion</a>"
     },
     {
       "ticker": "NVDA",
@@ -78,8 +78,8 @@
       "weight": "7.78%",
       "quantity": 576.56,
       "initial_price": 13.49,
-      "last_price": 130.87,
-      "news": "<a href=\"https://www.fool.com.au/2026/12/07/growth-vs-governance-would-i-buy-the-dip-on-nvidia-shares/\" target=\"_blank\">Growth vs governance: Would I buy the dip on Nvidia shares?</a>"
+      "last_price": 129.86,
+      "news": "<a href=\"https://biztoc.com/x/6fc62d6ea8d4a948\" target=\"_blank\">A 65-Year-Old Who Bought 1,000 NVIDIA Shares at $47 Just Watched It Sink 8% in What Dan Ives Calls a \u2018Category Five Storm.\u2019 Here\u2019s What\u2019s Left of His $92,000 Gain</a>"
     },
     {
       "ticker": "PLTR",
@@ -87,7 +87,7 @@
       "weight": "4.44%",
       "quantity": 467.84,
       "initial_price": 9.5,
-      "last_price": 177.56,
+      "last_price": 184.42,
       "news": "No news available"
     },
     {
@@ -96,7 +96,7 @@
       "weight": "4.44%",
       "quantity": 32.37,
       "initial_price": 137.32,
-      "last_price": 245.47,
+      "last_price": 257.23,
       "news": "No news available"
     },
     {
@@ -105,7 +105,7 @@
       "weight": "3.33%",
       "quantity": 54.05,
       "initial_price": 61.67,
-      "last_price": 48.86,
+      "last_price": 49.09,
       "news": "No news available"
     },
     {
@@ -114,7 +114,7 @@
       "weight": "4.44%",
       "quantity": 77.92,
       "initial_price": 57.04,
-      "last_price": 312.06,
+      "last_price": 316.38,
       "news": "<a href=\"https://fortune.com/2026/11/27/best-stocks-to-invest-in-2027-five-market-trends-ai-interest-rates-weight-loss-drugs-solar-energy/\" target=\"_blank\">5 trends that will define 2027\u2014and how to invest in them</a>"
     },
     {
@@ -123,8 +123,8 @@
       "weight": "3.33%",
       "quantity": 13.28,
       "initial_price": 251.0,
-      "last_price": 282.53,
-      "news": "<a href=\"https://www.dailymail.com/tvshowbiz/article-16342753/Where-cast-Knight-Rider-Hoffs-Baywatch-fame.html\" target=\"_blank\">Where are the cast of Knight Rider now? From The Hoff's Baywatch fame to the voice of KITT approaching 100, what became of the stars</a>"
+      "last_price": 298.28,
+      "news": "<a href=\"https://www.lifesciencesworld.com/how-long-should-you-call-coyotes/\" target=\"_blank\">How long should you call coyotes?</a>"
     },
     {
       "ticker": "SSYS",
@@ -132,7 +132,7 @@
       "weight": "3.33%",
       "quantity": 267.31,
       "initial_price": 12.47,
-      "last_price": 4.96,
+      "last_price": 5.13,
       "news": "No news available"
     },
     {
@@ -141,8 +141,8 @@
       "weight": "2.22%",
       "quantity": 452.59,
       "initial_price": 4.91,
-      "last_price": 1.25,
-      "news": "<a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364110\" target=\"_blank\">Associations between adherence to infant feeding guidelines and asthma medication dispensing in early childhood: A nationwide cohort study</a>"
+      "last_price": 1.21,
+      "news": "<a href=\"https://radarbg.com/x402\" target=\"_blank\">Show HN: Pay-per-call B2B/dev APIs over HTTP 402 (x402), $0.001\u2013$0.005/call</a>"
     },
     {
       "ticker": "ROBO",
@@ -150,8 +150,8 @@
       "weight": "16.67%",
       "quantity": 349.31,
       "initial_price": 47.71,
-      "last_price": 67.39,
-      "news": "<a href=\"https://comicbook.com/gaming/news/fo76-fallout-76-update-season-27-world-pets-patch-notes/\" target=\"_blank\">New Fallout 76 Update Released to Begin Season 27, Full List of Changes Revealed</a>"
+      "last_price": 68.1,
+      "news": "<a href=\"https://www.edf.org/media/report-us-fast-public-electric-vehicle-chargers-track-triple-2030-though-federal-support\" target=\"_blank\">Report: U.S. fast public electric vehicle chargers on track to triple by 2030, though federal support remains crucial</a>"
     },
     {
       "ticker": "SOXX",
@@ -159,7 +159,7 @@
       "weight": "11.11%",
       "quantity": 113.92,
       "initial_price": 97.53,
-      "last_price": 131.86,
+      "last_price": 130.95,
       "news": "No news available"
     },
     {
@@ -168,7 +168,7 @@
       "weight": "11.11%",
       "quantity": 155.38,
       "initial_price": 71.51,
-      "last_price": 158.2,
+      "last_price": 159.05,
       "news": "<a href=\"https://biztoc.com/x/faa1d28fc00cd057\" target=\"_blank\">ESGU Trailed IVV by $26,370 on $300,000 Over Five Years. Its ESG Tilts Are Part of the Reason</a>"
     },
     {
@@ -177,11 +177,11 @@
       "weight": "5.56%",
       "quantity": 320.03,
       "initial_price": 17.36,
-      "last_price": 14.81,
+      "last_price": 14.73,
       "news": "No news available"
     }
   ],
-  "last_updated": "2026-12-07T16:00:00+00:00",
-  "data_date": "2026-12-07",
+  "last_updated": "2026-12-08T16:00:00+00:00",
+  "data_date": "2026-12-08",
   "chart_path": "charts/portfolio_vs_benchmarks.png"
 }
