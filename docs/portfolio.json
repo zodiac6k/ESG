@@ -19,19 +19,19 @@
   },
   "metrics": {
     "Portfolio": {
-      "Total Return": "84.05%",
-      "CAGR": "22.55%",
+      "Total Return": "76.05%",
+      "CAGR": "20.75%",
       "Max Drawdown": "-38.34%",
-      "Sharpe Ratio": "0.59"
+      "Sharpe Ratio": "0.55"
     },
     "QQQ": {
-      "Total Return": "67.46%",
-      "CAGR": "18.75%",
+      "Total Return": "62.06%",
+      "CAGR": "17.46%",
       "Max Drawdown": "-33.97%"
     },
     "SPY": {
-      "Total Return": "61.64%",
-      "CAGR": "17.36%",
+      "Total Return": "56.90%",
+      "CAGR": "16.20%",
       "Max Drawdown": "-24.47%"
     }
   },
@@ -42,7 +42,7 @@
       "weight": "5.56%",
       "quantity": 27.35,
       "initial_price": 203.14,
-      "last_price": 399.31,
+      "last_price": 384.37,
       "news": "<a href=\"https://timesofindia.indiatimes.com/toi-blogs/opinion-desk/post-scriptdekh-raha-hai-binod-the-phulera-lexicon/articleshow/136591192.cms\" target=\"_blank\">POST SCRIPT|Dekh Raha Hai, Binod: The Phulera Lexicon</a>"
     },
     {
@@ -51,8 +51,8 @@
       "weight": "4.44%",
       "quantity": 75.09,
       "initial_price": 59.19,
-      "last_price": 161.46,
-      "news": "<a href=\"https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/\" target=\"_blank\">How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore</a>"
+      "last_price": 152.84,
+      "news": "<a href=\"https://www.storagereview.com/news/aws-reinvent-2026-recap-part-1\" target=\"_blank\">AWS re:Invent 2026 Recap Part 1: Two-Host VCF 9 on Amazon EVS, Nitro v7 at 1.6 Tbps, and Xeon M9i in Preview</a>"
     },
     {
       "ticker": "HON",
@@ -60,8 +60,8 @@
       "weight": "4.44%",
       "quantity": 29.71,
       "initial_price": 149.62,
-      "last_price": 235.83,
-      "news": "<a href=\"https://punchng.com/state-police-govs-finally-get-policing-powers/\" target=\"_blank\">State police: Govs finally get policing powers</a>"
+      "last_price": 227.16,
+      "news": "<a href=\"https://punchng.com/aiyedatiwa-presents-n937-24bn-2027-budget-to-ondo-assembly/\" target=\"_blank\">Aiyedatiwa presents N937.24bn 2027 budget to Ondo assembly</a>"
     },
     {
       "ticker": "MSFT",
@@ -69,7 +69,7 @@
       "weight": "7.78%",
       "quantity": 38.5,
       "initial_price": 202.0,
-      "last_price": 457.89,
+      "last_price": 441.6,
       "news": "<a href=\"https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html\" target=\"_blank\">Wall Street's new overnight trading helped Nvidia claw back nearly $80 billion</a>"
     },
     {
@@ -78,7 +78,7 @@
       "weight": "7.78%",
       "quantity": 576.56,
       "initial_price": 13.49,
-      "last_price": 132.82,
+      "last_price": 125.57,
       "news": "<a href=\"https://biztoc.com/x/83544f8be36eca25\" target=\"_blank\">Nvidia 10-Q filing risks: delay, disclosure, and governance concerns</a>"
     },
     {
@@ -87,7 +87,7 @@
       "weight": "4.44%",
       "quantity": 467.84,
       "initial_price": 9.5,
-      "last_price": 188.41,
+      "last_price": 180.87,
       "news": "No news available"
     },
     {
@@ -96,7 +96,7 @@
       "weight": "4.44%",
       "quantity": 32.37,
       "initial_price": 137.32,
-      "last_price": 246.37,
+      "last_price": 234.57,
       "news": "No news available"
     },
     {
@@ -105,7 +105,7 @@
       "weight": "3.33%",
       "quantity": 54.05,
       "initial_price": 61.67,
-      "last_price": 48.79,
+      "last_price": 46.32,
       "news": "No news available"
     },
     {
@@ -114,7 +114,7 @@
       "weight": "4.44%",
       "quantity": 77.92,
       "initial_price": 57.04,
-      "last_price": 325.98,
+      "last_price": 296.9,
       "news": "<a href=\"https://fortune.com/2026/11/27/best-stocks-to-invest-in-2027-five-market-trends-ai-interest-rates-weight-loss-drugs-solar-energy/\" target=\"_blank\">5 trends that will define 2027\u2014and how to invest in them</a>"
     },
     {
@@ -123,8 +123,8 @@
       "weight": "3.33%",
       "quantity": 13.28,
       "initial_price": 251.0,
-      "last_price": 292.24,
-      "news": "<a href=\"https://e360.yale.edu/digest/2026-arctic-report-card\" target=\"_blank\">Less Ice, More Fire: Report Details Stark Changes in Warming Arctic</a>"
+      "last_price": 279.39,
+      "news": "<a href=\"https://www.motorsport.com/wrc/news/fia-introduces-wrc-superlicence-ratifies-2027-structure-changes/10881993/\" target=\"_blank\">FIA introduces WRC superlicence, ratifies 2027 structure changes</a>"
     },
     {
       "ticker": "SSYS",
@@ -132,7 +132,7 @@
       "weight": "3.33%",
       "quantity": 267.31,
       "initial_price": 12.47,
-      "last_price": 5.15,
+      "last_price": 4.96,
       "news": "No news available"
     },
     {
@@ -141,7 +141,7 @@
       "weight": "2.22%",
       "quantity": 452.59,
       "initial_price": 4.91,
-      "last_price": 1.25,
+      "last_price": 1.18,
       "news": "<a href=\"https://radarbg.com/x402\" target=\"_blank\">Show HN: Pay-per-call B2B/dev APIs over HTTP 402 (x402), $0.001\u2013$0.005/call</a>"
     },
     {
@@ -150,7 +150,7 @@
       "weight": "16.67%",
       "quantity": 349.31,
       "initial_price": 47.71,
-      "last_price": 68.62,
+      "last_price": 66.04,
       "news": "<a href=\"https://www.edf.org/media/report-us-fast-public-electric-vehicle-chargers-track-triple-2030-though-federal-support\" target=\"_blank\">Report: U.S. fast public electric vehicle chargers on track to triple by 2030, though federal support remains crucial</a>"
     },
     {
@@ -159,7 +159,7 @@
       "weight": "11.11%",
       "quantity": 113.92,
       "initial_price": 97.53,
-      "last_price": 135.55,
+      "last_price": 128.74,
       "news": "No news available"
     },
     {
@@ -168,7 +168,7 @@
       "weight": "11.11%",
       "quantity": 155.38,
       "initial_price": 71.51,
-      "last_price": 159.11,
+      "last_price": 154.28,
       "news": "<a href=\"https://biztoc.com/x/faa1d28fc00cd057\" target=\"_blank\">ESGU Trailed IVV by $26,370 on $300,000 Over Five Years. Its ESG Tilts Are Part of the Reason</a>"
     },
     {
@@ -177,11 +177,11 @@
       "weight": "5.56%",
       "quantity": 320.03,
       "initial_price": 17.36,
-      "last_price": 14.75,
+      "last_price": 14.31,
       "news": "No news available"
     }
   ],
-  "last_updated": "2026-12-09T16:00:00+00:00",
-  "data_date": "2026-12-09",
+  "last_updated": "2026-12-10T16:00:00+00:00",
+  "data_date": "2026-12-10",
   "chart_path": "charts/portfolio_vs_benchmarks.png"
 }
