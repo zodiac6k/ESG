@@ -19,19 +19,19 @@
   },
   "metrics": {
     "Portfolio": {
-      "Total Return": "76.05%",
-      "CAGR": "20.75%",
+      "Total Return": "77.76%",
+      "CAGR": "21.14%",
       "Max Drawdown": "-38.34%",
-      "Sharpe Ratio": "0.55"
+      "Sharpe Ratio": "0.56"
     },
     "QQQ": {
-      "Total Return": "62.06%",
-      "CAGR": "17.46%",
+      "Total Return": "64.10%",
+      "CAGR": "17.95%",
       "Max Drawdown": "-33.97%"
     },
     "SPY": {
-      "Total Return": "56.90%",
-      "CAGR": "16.20%",
+      "Total Return": "57.30%",
+      "CAGR": "16.30%",
       "Max Drawdown": "-24.47%"
     }
   },
@@ -42,7 +42,7 @@
       "weight": "5.56%",
       "quantity": 27.35,
       "initial_price": 203.14,
-      "last_price": 384.37,
+      "last_price": 386.16,
       "news": "<a href=\"https://timesofindia.indiatimes.com/toi-blogs/opinion-desk/post-scriptdekh-raha-hai-binod-the-phulera-lexicon/articleshow/136591192.cms\" target=\"_blank\">POST SCRIPT|Dekh Raha Hai, Binod: The Phulera Lexicon</a>"
     },
     {
@@ -51,8 +51,8 @@
       "weight": "4.44%",
       "quantity": 75.09,
       "initial_price": 59.19,
-      "last_price": 152.84,
-      "news": "<a href=\"https://www.storagereview.com/news/aws-reinvent-2026-recap-part-1\" target=\"_blank\">AWS re:Invent 2026 Recap Part 1: Two-Host VCF 9 on Amazon EVS, Nitro v7 at 1.6 Tbps, and Xeon M9i in Preview</a>"
+      "last_price": 154.38,
+      "news": "<a href=\"https://aws.amazon.com/blogs/big-data/transform-data-lakes-in-place-with-amazon-redshift-and-apache-iceberg-v3/\" target=\"_blank\">Transform data lakes in place with Amazon Redshift and Apache Iceberg v3</a>"
     },
     {
       "ticker": "HON",
@@ -60,7 +60,7 @@
       "weight": "4.44%",
       "quantity": 29.71,
       "initial_price": 149.62,
-      "last_price": 227.16,
+      "last_price": 227.76,
       "news": "<a href=\"https://punchng.com/aiyedatiwa-presents-n937-24bn-2027-budget-to-ondo-assembly/\" target=\"_blank\">Aiyedatiwa presents N937.24bn 2027 budget to Ondo assembly</a>"
     },
     {
@@ -69,7 +69,7 @@
       "weight": "7.78%",
       "quantity": 38.5,
       "initial_price": 202.0,
-      "last_price": 441.6,
+      "last_price": 439.91,
       "news": "<a href=\"https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html\" target=\"_blank\">Wall Street's new overnight trading helped Nvidia claw back nearly $80 billion</a>"
     },
     {
@@ -78,7 +78,7 @@
       "weight": "7.78%",
       "quantity": 576.56,
       "initial_price": 13.49,
-      "last_price": 125.57,
+      "last_price": 127.53,
       "news": "<a href=\"https://biztoc.com/x/83544f8be36eca25\" target=\"_blank\">Nvidia 10-Q filing risks: delay, disclosure, and governance concerns</a>"
     },
     {
@@ -87,7 +87,7 @@
       "weight": "4.44%",
       "quantity": 467.84,
       "initial_price": 9.5,
-      "last_price": 180.87,
+      "last_price": 179.83,
       "news": "No news available"
     },
     {
@@ -96,7 +96,7 @@
       "weight": "4.44%",
       "quantity": 32.37,
       "initial_price": 137.32,
-      "last_price": 234.57,
+      "last_price": 231.4,
       "news": "No news available"
     },
     {
@@ -105,7 +105,7 @@
       "weight": "3.33%",
       "quantity": 54.05,
       "initial_price": 61.67,
-      "last_price": 46.32,
+      "last_price": 46.76,
       "news": "No news available"
     },
     {
@@ -114,7 +114,7 @@
       "weight": "4.44%",
       "quantity": 77.92,
       "initial_price": 57.04,
-      "last_price": 296.9,
+      "last_price": 309.87,
       "news": "<a href=\"https://fortune.com/2026/11/27/best-stocks-to-invest-in-2027-five-market-trends-ai-interest-rates-weight-loss-drugs-solar-energy/\" target=\"_blank\">5 trends that will define 2027\u2014and how to invest in them</a>"
     },
     {
@@ -123,8 +123,8 @@
       "weight": "3.33%",
       "quantity": 13.28,
       "initial_price": 251.0,
-      "last_price": 279.39,
-      "news": "<a href=\"https://www.motorsport.com/wrc/news/fia-introduces-wrc-superlicence-ratifies-2027-structure-changes/10881993/\" target=\"_blank\">FIA introduces WRC superlicence, ratifies 2027 structure changes</a>"
+      "last_price": 265.0,
+      "news": "<a href=\"https://weandthecolor.com/color-palettes-for-2027-are-all-about-proportion-here-are-100-you-can-test-by-dragging/213796\" target=\"_blank\">Color Palettes for 2027 Are All About Proportion. Here Are 100 You Can Test by Dragging</a>"
     },
     {
       "ticker": "SSYS",
@@ -132,7 +132,7 @@
       "weight": "3.33%",
       "quantity": 267.31,
       "initial_price": 12.47,
-      "last_price": 4.96,
+      "last_price": 5.06,
       "news": "No news available"
     },
     {
@@ -141,7 +141,7 @@
       "weight": "2.22%",
       "quantity": 452.59,
       "initial_price": 4.91,
-      "last_price": 1.18,
+      "last_price": 1.25,
       "news": "<a href=\"https://radarbg.com/x402\" target=\"_blank\">Show HN: Pay-per-call B2B/dev APIs over HTTP 402 (x402), $0.001\u2013$0.005/call</a>"
     },
     {
@@ -150,7 +150,7 @@
       "weight": "16.67%",
       "quantity": 349.31,
       "initial_price": 47.71,
-      "last_price": 66.04,
+      "last_price": 66.61,
       "news": "<a href=\"https://www.edf.org/media/report-us-fast-public-electric-vehicle-chargers-track-triple-2030-though-federal-support\" target=\"_blank\">Report: U.S. fast public electric vehicle chargers on track to triple by 2030, though federal support remains crucial</a>"
     },
     {
@@ -159,7 +159,7 @@
       "weight": "11.11%",
       "quantity": 113.92,
       "initial_price": 97.53,
-      "last_price": 128.74,
+      "last_price": 133.75,
       "news": "No news available"
     },
     {
@@ -168,8 +168,8 @@
       "weight": "11.11%",
       "quantity": 155.38,
       "initial_price": 71.51,
-      "last_price": 154.28,
-      "news": "<a href=\"https://biztoc.com/x/faa1d28fc00cd057\" target=\"_blank\">ESGU Trailed IVV by $26,370 on $300,000 Over Five Years. Its ESG Tilts Are Part of the Reason</a>"
+      "last_price": 154.6,
+      "news": "No news available"
     },
     {
       "ticker": "ICLN",
@@ -177,11 +177,11 @@
       "weight": "5.56%",
       "quantity": 320.03,
       "initial_price": 17.36,
-      "last_price": 14.31,
+      "last_price": 14.4,
       "news": "No news available"
     }
   ],
-  "last_updated": "2026-12-10T16:00:00+00:00",
-  "data_date": "2026-12-10",
+  "last_updated": "2026-12-11T16:00:00+00:00",
+  "data_date": "2026-12-11",
   "chart_path": "charts/portfolio_vs_benchmarks.png"
 }
