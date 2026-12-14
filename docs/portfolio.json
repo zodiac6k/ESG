@@ -61,7 +61,7 @@
       "quantity": 29.71,
       "initial_price": 149.62,
       "last_price": 227.76,
-      "news": "<a href=\"https://en.antaranews.com/news/449587/saudi-fund-for-development-lays-foundation-stone-for-housing-infrastructure-works-in-guyana\" target=\"_blank\">Saudi Fund for Development Lays Foundation Stone for Housing Infrastructure Works in Guyana</a>"
+      "news": "<a href=\"https://www.designboom.com/design/transportation-design-journey-destination-trains-airplanes/\" target=\"_blank\">what if we designed transportation around the journey, not the destination?</a>"
     },
     {
       "ticker": "MSFT",
@@ -79,7 +79,7 @@
       "quantity": 576.56,
       "initial_price": 13.49,
       "last_price": 127.53,
-      "news": "<a href=\"https://biztoc.com/x/83544f8be36eca25\" target=\"_blank\">Nvidia 10-Q filing risks: delay, disclosure, and governance concerns</a>"
+      "news": "<a href=\"https://biztoc.com/x/51185c5053623f86\" target=\"_blank\">Nvidia \u201cHas Its Problems Right Now. Broadcom Does Not,\u201d per Stephanie Link. Is It Time to Switch?</a>"
     },
     {
       "ticker": "PLTR",
@@ -124,7 +124,7 @@
       "quantity": 13.28,
       "initial_price": 251.0,
       "last_price": 265.0,
-      "news": "<a href=\"https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-urumqi-istanbul-e325/\" target=\"_blank\">Discover the spectacular Chinese region of Xinjiang  \ufe0f 2-in-1 flights from many European cities to Urumqi & Istanbul from \u20ac325</a>"
+      "news": "<a href=\"https://www.lifesciencesworld.com/how-intelligent-are-bison/\" target=\"_blank\">How intelligent are bison?</a>"
     },
     {
       "ticker": "SSYS",
@@ -181,7 +181,7 @@
       "news": "No news available"
     }
   ],
-  "last_updated": "2026-12-12T16:00:00+00:00",
-  "data_date": "2026-12-12",
+  "last_updated": "2026-12-13T16:00:00+00:00",
+  "data_date": "2026-12-13",
   "chart_path": "charts/portfolio_vs_benchmarks.png"
 }
