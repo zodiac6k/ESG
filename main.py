@@ -9,8 +9,12 @@ import shutil
 # CONFIGURATION
 # -----------------------------
 START_DATE = "2019-01-01"
-END_DATE = "2025-07-01"
+# End date = tomorrow, so the latest close is always included
+# (yfinance treats "end" as exclusive). Was hard-coded to 2025-07-01,
+# which froze the dashboard at July 2025.
+END_DATE = (pd.Timestamp.today().normalize() + pd.Timedelta(days=1)).strftime("%Y-%m-%d")
 INITIAL_INVESTMENT = 100000  # USD
+RISK_FREE_RATE = 0.03  # annual, used for the Sharpe ratio
 ROLLING_WINDOW = 126  # ~6 months
 
 # Portfolio tickers and weights
@@ -89,34 +93,55 @@ for b in bench_data.columns:
 # -----------------------------
 # PORTFOLIO METRICS
 # -----------------------------
-cagr = (portfolio_values.iloc[-1] / portfolio_values.iloc[0]) ** (252 / len(portfolio_returns)) - 1
-volatility = portfolio_returns.std() * np.sqrt(252)
-sharpe = cagr / volatility
-max_drawdown = ((portfolio_values / portfolio_values.cummax()) - 1).min()
+def series_metrics(values):
+    """CAGR (actual calendar years), volatility, Sharpe (excess over risk-free) and max drawdown."""
+    values = values.dropna()
+    rets = values.pct_change().dropna()
+    years = (values.index[-1] - values.index[0]).days / 365.25
+    cagr = (values.iloc[-1] / values.iloc[0]) ** (1 / years) - 1
+    vol = rets.std() * np.sqrt(252)
+    sharpe = ((rets - RISK_FREE_RATE / 252).mean() * 252) / vol
+    mdd = ((values / values.cummax()) - 1).min()
+    return cagr, vol, sharpe, mdd
+
+
+def fmt_metrics(m):
+    cagr, vol, sharpe, mdd = m
+    return [f"{cagr*100:.2f}%", f"{vol*100:.2f}%", f"{sharpe:.2f}", f"{mdd*100:.2f}%"]
+
+
+# Benchmarks measured over the same dates as the portfolio
+bench_data = bench_data.loc[bench_data.index >= portfolio_values.index[0]]
+
+cagr, volatility, sharpe, max_drawdown = series_metrics(portfolio_values)
 
 metrics = pd.DataFrame({
-    "Portfolio": [f"{cagr*100:.2f}%", f"{volatility*100:.2f}%", f"{sharpe:.2f}", f"{max_drawdown*100:.2f}%"],
-    "QQQ": [
-        f"{((bench_data['QQQ'].iloc[-1]/bench_data['QQQ'].iloc[0])**(252/len(bench_data))-1)*100:.2f}%",
-        "", "", ""
-    ],
-    "SPY": [
-        f"{((bench_data['SPY'].iloc[-1]/bench_data['SPY'].iloc[0])**(252/len(bench_data))-1)*100:.2f}%",
-        "", "", ""
-    ]
-}, index=["CAGR", "Volatility", "Sharpe Ratio", "Max Drawdown"])
+    "Portfolio": fmt_metrics((cagr, volatility, sharpe, max_drawdown)),
+    "QQQ": fmt_metrics(series_metrics(bench_data["QQQ"])),
+    "SPY": fmt_metrics(series_metrics(bench_data["SPY"])),
+    "ESGU": fmt_metrics(series_metrics(bench_data["ESGU"])),
+}, index=["CAGR", "Volatility", f"Sharpe Ratio (rf {RISK_FREE_RATE:.0%})", "Max Drawdown"])
 
 # -----------------------------
 # MULTI-TIMEFRAME COMPARISON
 # -----------------------------
-def calc_return(series, days):
-    if len(series) < days:
+def calc_return(series, start_date):
+    """% return from the last close on or before start_date to the latest close."""
+    series = series.dropna()
+    base = series.loc[series.index <= start_date]
+    if base.empty:
         return np.nan
-    return ((series.iloc[-1] / series.iloc[-days]) - 1) * 100
+    return ((series.iloc[-1] / base.iloc[-1]) - 1) * 100
 
+
+last_date = portfolio_values.index[-1]
 timeframes = {
-    "1M": 21, "3M": 63, "6M": 126, "YTD": (pd.Timestamp.today().dayofyear // 7) * 5,
-    "1Y": 252, "Since Inception": len(portfolio_values) - 1
+    "1M": last_date - pd.DateOffset(months=1),
+    "3M": last_date - pd.DateOffset(months=3),
+    "6M": last_date - pd.DateOffset(months=6),
+    "YTD": pd.Timestamp(year=last_date.year, month=1, day=1) - pd.Timedelta(days=1),  # last close of prior year
+    "1Y": last_date - pd.DateOffset(years=1),
+    "Since Inception": portfolio_values.index[0],
 }
 
 comparison = pd.DataFrame(index=timeframes.keys())
@@ -140,11 +165,15 @@ price_change_colors = {
 company_names = {}
 news_data = {}
 for t in weights.keys():
-    info = yf.Ticker(t).info
-    company_names[t] = info.get("longName", t)
     try:
-        news_item = yf.Ticker(t).news[0]
-        news_data[t] = f'<a href="{news_item["link"]}" target="_blank">{news_item["title"]}</a>'
+        company_names[t] = yf.Ticker(t).info.get("longName", t)
+    except Exception:
+        company_names[t] = t
+    try:
+        item = yf.Ticker(t).news[0]
+        item = item.get("content", item)  # newer yfinance nests fields under "content"
+        link = item.get("link") or (item.get("canonicalUrl") or {}).get("url")
+        news_data[t] = f'<a href="{link}" target="_blank">{item["title"]}</a>' if link else "No news available"
     except Exception:
         news_data[t] = "No news available"
 
@@ -218,6 +247,7 @@ for t in weights.keys():
 perf_html = f"""
 <div style="padding:10px;background:#f1f3f5;border-radius:10px;margin-bottom:20px;">
 <h2>Current Portfolio Value: ${last_val:,.2f} <span style="color:{color_daily};">{arrow} {daily_change_pct:.2f}%</span></h2>
+<p>Market data as of {last_date:%d %b %Y} (latest close). Period since {portfolio_values.index[0]:%d %b %Y}.</p>
 <p>QQQ daily: {bench_daily['QQQ']:.2f}% | SPY daily: {bench_daily['SPY']:.2f}% | ESGU daily: {bench_daily['ESGU']:.2f}%</p>
 </div>
 """

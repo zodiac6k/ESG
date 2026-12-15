@@ -2,12 +2,20 @@ name: Daily Refresh
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "30 0 * * *"   # 30 min after the backtest workflow
   workflow_dispatch:
+
+# Both dashboard workflows share this group, so they run one after the other
+# instead of racing to push to main.
+concurrency:
+  group: dashboard-commit
+  cancel-in-progress: false
 
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout repository
@@ -32,8 +40,8 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add docs/portfolio.json
-          git commit -m "Auto-update dashboard (daily)" || echo "No changes to commit"
-          git pull --rebase origin main || true
-          git push origin main --force-with-lease
+          git add docs/portfolio.json docs/charts/portfolio_growth_since_2022.png
+          git commit -m "Auto-update portfolio data (daily)" || echo "No changes to commit"
+          git pull --rebase origin main
+          git push origin main
         
