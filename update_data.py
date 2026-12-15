@@ -33,30 +33,27 @@ portfolio_allocations = {
 
 
 def fetch_live_prices(tickers):
-    """Fetch live prices for multiple tickers as of yesterday with retry and fallback"""
-    results = {}
-    yesterday = (datetime.now() - timedelta(days=1)).strftime('%Y-%m-%d')
-    
+    """Fetch the latest available close for each ticker.
+
+    Returns (prices, dates): prices[ticker] is the last adjusted close (None if
+    unavailable) and dates[ticker] is the trading date of that close.
+    """
+    results, dates = {}, {}
     for ticker in tickers:
         try:
-            # Fetch data for yesterday specifically
-            data = yf.download(ticker, start=yesterday, end=yesterday, auto_adjust=False, progress=False)
-            if data.empty:
-                print(f"⚠ No data for {ticker} on {yesterday}")
-                # Fallback to most recent available data
-                fallback_data = yf.download(ticker, period="5d", auto_adjust=False, progress=False)
-                if not fallback_data.empty:
-                    results[ticker] = float(fallback_data["Adj Close"].iloc[-1].item())
-                    print(f"⚠ Using most recent data for {ticker}: {results[ticker]}")
-                else:
-                    results[ticker] = 0
+            data = yf.download(ticker, period="5d", auto_adjust=False, progress=False)
+            closes = data["Adj Close"].dropna() if not data.empty else data
+            if len(closes):
+                results[ticker] = float(closes.iloc[-1].item())
+                dates[ticker] = closes.index[-1].strftime('%Y-%m-%d')
+                print(f"✓ {ticker}: {results[ticker]:.2f} ({dates[ticker]})")
             else:
-                results[ticker] = float(data["Adj Close"].iloc[-1].item()) if not data["Adj Close"].empty else 0
-                print(f"✓ Fetched {ticker} price for {yesterday}: {results[ticker]}")
+                print(f"⚠ No recent data for {ticker}")
+                results[ticker] = None
         except Exception as e:
             print(f"⚠ Failed to fetch {ticker}: {e}")
-            results[ticker] = 0
-    return results
+            results[ticker] = None
+    return results, dates
 
 def fetch_newsapi_articles(ticker):
     """Fetch ESG-related news via NewsAPI"""
@@ -86,30 +83,40 @@ def fetch_newsapi_articles(ticker):
         return None
 
 
-def calculate_metrics(portfolio_daily):
-    """Calculate portfolio performance metrics"""
-    cum_return = (1 + portfolio_daily).cumprod()
+RISK_FREE_RATE = 0.03  # annual, used for the Sharpe ratio
+
+
+def calculate_metrics(daily_returns):
+    """Total return, CAGR and max drawdown from a series of daily returns.
+
+    The CAGR uses the actual length of the period (first to last date),
+    not a fixed number of years.
+    """
+    cum_return = (1 + daily_returns).cumprod()
     total_return = float(cum_return.iloc[-1] - 1)
-    cagr = float(cum_return.iloc[-1] ** (1 / 3) - 1)
+    # Period starts at the close before the first return
+    years = (daily_returns.index[-1] - daily_returns.index[0]).days / 365.25 + 1 / 252
+    cagr = float(cum_return.iloc[-1] ** (1 / years) - 1)
     max_drawdown = float((cum_return / np.maximum.accumulate(cum_return) - 1).min())
     return total_return, cagr, max_drawdown
 
-def calculate_sharpe_ratio(returns, risk_free_rate=0.03):
-    """Calculate annualized Sharpe ratio"""
-    excess_returns = returns - risk_free_rate/252  # Daily risk-free rate
-    return (returns.mean() * 252) / (returns.std() * np.sqrt(252))
+
+def calculate_sharpe_ratio(returns, risk_free_rate=RISK_FREE_RATE):
+    """Annualized Sharpe ratio using excess return over the risk-free rate"""
+    excess_returns = returns - risk_free_rate / 252  # daily risk-free rate
+    return float((excess_returns.mean() * 252) / (returns.std() * np.sqrt(252)))
 
 # Create output directories
 os.makedirs("docs/charts", exist_ok=True)
 
 # Fetch live prices
 tickers = list(portfolio_allocations.keys())
-live_prices = fetch_live_prices(tickers)
+live_prices, price_dates = fetch_live_prices(tickers)
 
 # After fetching prices
-for ticker, price in live_prices.items():
-    if price == 0:
-        print(f"⚠️ Warning: Unable to get valid price for {ticker}")
+missing_prices = [t for t, p in live_prices.items() if p is None]
+for ticker in missing_prices:
+    print(f"⚠️ Warning: Unable to get valid price for {ticker}")
 
 # Add this function:
 def get_company_names(tickers):
@@ -128,7 +135,8 @@ company_names = get_company_names(tickers)
 # Build holdings list with news
 holdings = []
 for ticker, info in portfolio_allocations.items():
-    last_price = round(live_prices.get(ticker, 0), 2)
+    price = live_prices.get(ticker)
+    last_price = round(price, 2) if price is not None else None
     news_html = fetch_newsapi_articles(ticker) or "No news available"
     holdings.append({
         "ticker": ticker,
@@ -137,6 +145,7 @@ for ticker, info in portfolio_allocations.items():
         "quantity": info["quantity"],
         "initial_price": info["initial_price"],
         "last_price": last_price,
+        "price_date": price_dates.get(ticker),
         "news": news_html
     })
 
@@ -163,7 +172,7 @@ plt.title("Portfolio vs Benchmarks Growth")
 plt.legend()
 plt.grid(True)
 plt.tight_layout()
-plt.savefig("docs/charts/portfolio_vs_benchmarks.png")
+plt.savefig("docs/charts/portfolio_growth_since_2022.png")
 plt.close()
 
 # Calculate metrics
@@ -171,6 +180,8 @@ portfolio_total_return, portfolio_cagr, portfolio_mdd = calculate_metrics(portfo
 qqq_total_return, qqq_cagr, qqq_mdd = calculate_metrics(data["QQQ"].pct_change(fill_method=None).dropna())
 spy_total_return, spy_cagr, spy_mdd = calculate_metrics(data["SPY"].pct_change(fill_method=None).dropna())
 portfolio_sharpe = calculate_sharpe_ratio(portfolio_returns)
+qqq_sharpe = calculate_sharpe_ratio(data["QQQ"].pct_change(fill_method=None).dropna())
+spy_sharpe = calculate_sharpe_ratio(data["SPY"].pct_change(fill_method=None).dropna())
 
 benchmark_metrics = {
     "Portfolio": {
@@ -182,30 +193,37 @@ benchmark_metrics = {
     "QQQ": {
         "Total Return": f"{qqq_total_return:.2%}",
         "CAGR": f"{qqq_cagr:.2%}",
-        "Max Drawdown": f"{qqq_mdd:.2%}"
+        "Max Drawdown": f"{qqq_mdd:.2%}",
+        "Sharpe Ratio": f"{qqq_sharpe:.2f}"
     },
     "SPY": {
         "Total Return": f"{spy_total_return:.2%}",
         "CAGR": f"{spy_cagr:.2%}",
-        "Max Drawdown": f"{spy_mdd:.2%}"
+        "Max Drawdown": f"{spy_mdd:.2%}",
+        "Sharpe Ratio": f"{spy_sharpe:.2f}"
     }
 }
 
 # === Final JSON Output ===
-yesterday = datetime.now() - timedelta(days=1)
+data_date = portfolio_returns.index[-1].strftime('%Y-%m-%d')  # last trading day in the data
 output = {
     "portfolio_weights": {k: v["weight"] for k, v in portfolio_allocations.items()},
     "metrics": benchmark_metrics,
+    "metrics_period": {"start": portfolio_returns.index[0].strftime('%Y-%m-%d'), "end": data_date,
+                       "risk_free_rate": RISK_FREE_RATE},
     "holdings": holdings,
-    "last_updated": yesterday.replace(hour=16, minute=0, second=0, microsecond=0, tzinfo=UTC).isoformat(),
-    "data_date": yesterday.strftime('%Y-%m-%d'),
-    "chart_path": "charts/portfolio_vs_benchmarks.png"
+    "missing_prices": missing_prices,
+    "last_updated": datetime.now(UTC).replace(microsecond=0).isoformat(),
+    "data_date": data_date,
+    "chart_path": "charts/portfolio_growth_since_2022.png"
 }
 
 with open("docs/portfolio.json", "w") as f:
     json.dump(output, f, indent=2)
 
-print(f"Portfolio updated successfully with yesterday's data ({yesterday.strftime('%Y-%m-%d')}), benchmarks, ESG news, and robust error handling.")
+print(f"Portfolio updated with market data up to {data_date}.")
+if missing_prices:
+    print(f"⚠️ Missing prices (shown as null): {', '.join(missing_prices)}")
 
 # Set NEWS_API_KEY environment variable before running:
 # Windows: set NEWS_API_KEY=your_api_key
