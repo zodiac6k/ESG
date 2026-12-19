@@ -20,20 +20,27 @@
   "metrics": {
     "Portfolio": {
       "Total Return": "89.61%",
-      "CAGR": "23.77%",
+      "CAGR": "13.78%",
       "Max Drawdown": "-38.34%",
-      "Sharpe Ratio": "0.60"
+      "Sharpe Ratio": "0.50"
     },
     "QQQ": {
       "Total Return": "73.66%",
-      "CAGR": "20.20%",
-      "Max Drawdown": "-33.97%"
+      "CAGR": "11.78%",
+      "Max Drawdown": "-33.97%",
+      "Sharpe Ratio": "0.46"
     },
     "SPY": {
       "Total Return": "62.76%",
-      "CAGR": "17.63%",
-      "Max Drawdown": "-24.47%"
+      "CAGR": "10.33%",
+      "Max Drawdown": "-24.47%",
+      "Sharpe Ratio": "0.48"
     }
+  },
+  "metrics_period": {
+    "start": "2022-01-04",
+    "end": "2026-12-18",
+    "risk_free_rate": 0.03
   },
   "holdings": [
     {
@@ -43,6 +50,7 @@
       "quantity": 27.35,
       "initial_price": 203.14,
       "last_price": 398.15,
+      "price_date": "2026-12-18",
       "news": "<a href=\"https://timesofindia.indiatimes.com/toi-blogs/opinion-desk/post-scriptdekh-raha-hai-binod-the-phulera-lexicon/articleshow/136591192.cms\" target=\"_blank\">POST SCRIPT|Dekh Raha Hai, Binod: The Phulera Lexicon</a>"
     },
     {
@@ -52,6 +60,7 @@
       "quantity": 75.09,
       "initial_price": 59.19,
       "last_price": 162.52,
+      "price_date": "2026-12-18",
       "news": "<a href=\"https://www.naturalnews.com/2026-12-17-fcc-6g-push-draws-criticism-concerns-remain.html\" target=\"_blank\">FCC\u2019s 6G push draws criticism as health, privacy concerns remain unresolved</a>"
     },
     {
@@ -61,6 +70,7 @@
       "quantity": 29.71,
       "initial_price": 149.62,
       "last_price": 227.5,
+      "price_date": "2026-12-18",
       "news": "No news available"
     },
     {
@@ -70,6 +80,7 @@
       "quantity": 38.5,
       "initial_price": 202.0,
       "last_price": 452.15,
+      "price_date": "2026-12-18",
       "news": "<a href=\"https://www.zerohedge.com/markets/futures-surge-ai-deal-blitz-ahead-lutnick-grilling-and-micron-earnings-boe-surprises-hold\" target=\"_blank\">Futures Surge On AI Deal Blitz Ahead Of Lutnick Grilling And Micron Earnings; BOE Surprises With Hold</a>"
     },
     {
@@ -79,6 +90,7 @@
       "quantity": 576.56,
       "initial_price": 13.49,
       "last_price": 141.22,
+      "price_date": "2026-12-18",
       "news": "<a href=\"https://www.zerohedge.com/markets/futures-surge-ai-deal-blitz-ahead-lutnick-grilling-and-micron-earnings-boe-surprises-hold\" target=\"_blank\">Futures Surge On AI Deal Blitz Ahead Of Lutnick Grilling And Micron Earnings; BOE Surprises With Hold</a>"
     },
     {
@@ -88,6 +100,7 @@
       "quantity": 467.84,
       "initial_price": 9.5,
       "last_price": 204.26,
+      "price_date": "2026-12-18",
       "news": "<a href=\"https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-29\" target=\"_blank\">WER101-29</a>"
     },
     {
@@ -97,6 +110,7 @@
       "quantity": 32.37,
       "initial_price": 137.32,
       "last_price": 255.14,
+      "price_date": "2026-12-18",
       "news": "No news available"
     },
     {
@@ -106,6 +120,7 @@
       "quantity": 54.05,
       "initial_price": 61.67,
       "last_price": 49.33,
+      "price_date": "2026-12-18",
       "news": "No news available"
     },
     {
@@ -115,6 +130,7 @@
       "quantity": 77.92,
       "initial_price": 57.04,
       "last_price": 328.26,
+      "price_date": "2026-12-18",
       "news": "<a href=\"https://fortune.com/2026/11/27/best-stocks-to-invest-in-2027-five-market-trends-ai-interest-rates-weight-loss-drugs-solar-energy/\" target=\"_blank\">5 trends that will define 2027\u2014and how to invest in them</a>"
     },
     {
@@ -124,7 +140,8 @@
       "quantity": 13.28,
       "initial_price": 251.0,
       "last_price": 294.88,
-      "news": "<a href=\"https://www.lifesciencesworld.com/what-is-a-jumping-bug-that-looks-like-a-silverfish/\" target=\"_blank\">What is a jumping bug that looks like a silverfish?</a>"
+      "price_date": "2026-12-18",
+      "news": "<a href=\"https://www.lifesciencesworld.com/could-wolverine-survive-a-volcano/\" target=\"_blank\">Could wolverine survive a volcano?</a>"
     },
     {
       "ticker": "SSYS",
@@ -133,6 +150,7 @@
       "quantity": 267.31,
       "initial_price": 12.47,
       "last_price": 5.26,
+      "price_date": "2026-12-18",
       "news": "No news available"
     },
     {
@@ -142,6 +160,7 @@
       "quantity": 452.59,
       "initial_price": 4.91,
       "last_price": 1.32,
+      "price_date": "2026-12-18",
       "news": "<a href=\"https://thechronicle.com.gh/feeding-yourself-to-death-knust-researchers-say-ddt-have-been-found-in-vegetables-and-carbohydrates-we-eat/\" target=\"_blank\">Feeding Yourself To Death \u2026KNUST Researchers Say DDT Have Been Found In Vegetables And Carbohydrates We Eat</a>"
     },
     {
@@ -151,6 +170,7 @@
       "quantity": 349.31,
       "initial_price": 47.71,
       "last_price": 71.23,
+      "price_date": "2026-12-18",
       "news": "<a href=\"https://www.edf.org/media/report-us-fast-public-electric-vehicle-chargers-track-triple-2030-though-federal-support\" target=\"_blank\">Report: U.S. fast public electric vehicle chargers on track to triple by 2030, though federal support remains crucial</a>"
     },
     {
@@ -160,6 +180,7 @@
       "quantity": 113.92,
       "initial_price": 97.53,
       "last_price": 148.74,
+      "price_date": "2026-12-18",
       "news": "<a href=\"https://www.naturalnews.com/2026-12-12-deepseek-reportedly-aiming-bigger-valuation-shanghai-ipo.html\" target=\"_blank\">DeepSeek Reportedly Aiming for Bigger Valuation Amid Planned Shanghai IPO</a>"
     },
     {
@@ -169,6 +190,7 @@
       "quantity": 155.38,
       "initial_price": 71.51,
       "last_price": 159.27,
+      "price_date": "2026-12-18",
       "news": "No news available"
     },
     {
@@ -178,10 +200,12 @@
       "quantity": 320.03,
       "initial_price": 17.36,
       "last_price": 14.89,
+      "price_date": "2026-12-18",
       "news": "No news available"
     }
   ],
-  "last_updated": "2026-12-18T16:00:00+00:00",
+  "missing_prices": [],
+  "last_updated": "2026-12-19T05:33:31+00:00",
   "data_date": "2026-12-18",
-  "chart_path": "charts/portfolio_vs_benchmarks.png"
+  "chart_path": "charts/portfolio_growth_since_2022.png"
 }
