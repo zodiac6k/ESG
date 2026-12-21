@@ -71,7 +71,7 @@
       "initial_price": 149.62,
       "last_price": 227.5,
       "price_date": "2026-12-18",
-      "news": "<a href=\"https://www.un.org/sustainabledevelopment/blog/2026/12/internet-governance-forum-closes-nairobi/\" target=\"_blank\">Press Release | 21st Internet Governance Forum wraps up in Nairobi, charting shared responsibility in the age of AI</a>"
+      "news": "<a href=\"https://punchng.com/ogun-vows-fresh-crackdown-on-land-grabbers/\" target=\"_blank\">Ogun vows fresh crackdown on land grabbers</a>"
     },
     {
       "ticker": "MSFT",
@@ -141,7 +141,7 @@
       "initial_price": 251.0,
       "last_price": 294.88,
       "price_date": "2026-12-18",
-      "news": "<a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364589\" target=\"_blank\">Spatio-temporal variations of NDSI and its influencing factors in Southeastern Xizang from 2003 to 2022: A case study of Chamdo city</a>"
+      "news": "<a href=\"https://www.lifesciencesworld.com/how-many-crabs-went-missing-in-alaska/\" target=\"_blank\">How many crabs went missing in Alaska?</a>"
     },
     {
       "ticker": "SSYS",
@@ -205,7 +205,7 @@
     }
   ],
   "missing_prices": [],
-  "last_updated": "2026-12-20T05:29:32+00:00",
+  "last_updated": "2026-12-21T06:01:59+00:00",
   "data_date": "2026-12-18",
   "chart_path": "charts/portfolio_growth_since_2022.png"
 }
