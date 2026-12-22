@@ -85,6 +85,44 @@ def fetch_newsapi_articles(ticker):
 
 RISK_FREE_RATE = 0.03  # annual, used for the Sharpe ratio
 
+# Custom policy benchmark: 80% equity / 20% fixed income, rebalanced monthly
+CUSTOM_BENCH_NAME = "80/20 Equity/FI"
+CUSTOM_BENCH_WEIGHTS = {"SPY": 0.80, "AGG": 0.20}  # SPY = US equity, AGG = US aggregate bonds
+
+
+def blended_returns(prices, weights):
+    """Daily returns of a fixed-weight mix, rebalanced at each month start."""
+    rets = prices[list(weights)].pct_change(fill_method=None).dropna()
+    w = pd.Series(weights)
+    pieces, start_val = [], 1.0
+    for _, month in rets.groupby(rets.index.to_period("M")):
+        vals = (1 + month).cumprod().mul(w, axis=1).sum(axis=1) * start_val
+        pieces.append(vals)
+        start_val = vals.iloc[-1]
+    value = pd.concat(pieces)
+    first = value.iloc[0] - 1  # return on the first day
+    out = value.pct_change()
+    out.iloc[0] = first
+    return out
+
+
+def relative_metrics(port_rets, bench_rets):
+    """Beta, correlation, tracking error, information ratio and Jensen's alpha vs a benchmark."""
+    both = pd.concat([port_rets, bench_rets], axis=1, sort=True).dropna()
+    rp, rb = both.iloc[:, 0], both.iloc[:, 1]
+    beta = rp.cov(rb) / rb.var()
+    active = rp - rb
+    te = active.std() * np.sqrt(252)
+    rf_d = RISK_FREE_RATE / 252
+    alpha = ((rp - rf_d) - beta * (rb - rf_d)).mean() * 252
+    return {
+        "Beta": f"{beta:.2f}",
+        "Correlation": f"{rp.corr(rb):.2f}",
+        "Tracking Error": f"{te:.2%}",
+        "Information Ratio": f"{(active.mean() * 252) / te:.2f}",
+        "Jensen's Alpha": f"{alpha:+.2%}",
+    }
+
 
 def calculate_metrics(daily_returns):
     """Total return, CAGR and max drawdown from a series of daily returns.
@@ -150,7 +188,7 @@ for ticker, info in portfolio_allocations.items():
     })
 
 # Backtest: Portfolio vs Benchmarks
-benchmarks = ["QQQ", "SPY"]
+benchmarks = ["QQQ", "SPY", "AGG"]
 data = yf.download(tickers + benchmarks, start="2022-01-01", auto_adjust=False, progress=False)["Adj Close"]
 
 # Portfolio Growth
@@ -162,12 +200,15 @@ portfolio_growth = (1 + portfolio_returns).cumprod()
 # Benchmark Growth
 qqq_growth = (1 + data["QQQ"].pct_change(fill_method=None).dropna()).cumprod()
 spy_growth = (1 + data["SPY"].pct_change(fill_method=None).dropna()).cumprod()
+custom_returns = blended_returns(data, CUSTOM_BENCH_WEIGHTS)
+custom_growth = (1 + custom_returns).cumprod()
 
 # Plot comparison chart
 plt.figure(figsize=(10, 5))
 plt.plot(portfolio_growth.index, portfolio_growth, label="ESG Portfolio", linewidth=2)
 plt.plot(qqq_growth.index, qqq_growth, label="QQQ Benchmark", linestyle="--")
 plt.plot(spy_growth.index, spy_growth, label="SPY Benchmark", linestyle="--")
+plt.plot(custom_growth.index, custom_growth, label=f"{CUSTOM_BENCH_NAME} (SPY/AGG)", linestyle="--", color="black")
 plt.title("Portfolio vs Benchmarks Growth")
 plt.legend()
 plt.grid(True)
@@ -182,6 +223,8 @@ spy_total_return, spy_cagr, spy_mdd = calculate_metrics(data["SPY"].pct_change(f
 portfolio_sharpe = calculate_sharpe_ratio(portfolio_returns)
 qqq_sharpe = calculate_sharpe_ratio(data["QQQ"].pct_change(fill_method=None).dropna())
 spy_sharpe = calculate_sharpe_ratio(data["SPY"].pct_change(fill_method=None).dropna())
+custom_total_return, custom_cagr, custom_mdd = calculate_metrics(custom_returns)
+custom_sharpe = calculate_sharpe_ratio(custom_returns)
 
 benchmark_metrics = {
     "Portfolio": {
@@ -201,14 +244,30 @@ benchmark_metrics = {
         "CAGR": f"{spy_cagr:.2%}",
         "Max Drawdown": f"{spy_mdd:.2%}",
         "Sharpe Ratio": f"{spy_sharpe:.2f}"
+    },
+    CUSTOM_BENCH_NAME: {
+        "Total Return": f"{custom_total_return:.2%}",
+        "CAGR": f"{custom_cagr:.2%}",
+        "Max Drawdown": f"{custom_mdd:.2%}",
+        "Sharpe Ratio": f"{custom_sharpe:.2f}"
     }
 }
+
+# Portfolio relative to each benchmark
+relative = {CUSTOM_BENCH_NAME: relative_metrics(portfolio_returns, custom_returns),
+            "SPY": relative_metrics(portfolio_returns, data["SPY"].pct_change(fill_method=None)),
+            "QQQ": relative_metrics(portfolio_returns, data["QQQ"].pct_change(fill_method=None))}
+relative[CUSTOM_BENCH_NAME]["Excess CAGR"] = f"{portfolio_cagr - custom_cagr:+.2%}"
+relative["SPY"]["Excess CAGR"] = f"{portfolio_cagr - spy_cagr:+.2%}"
+relative["QQQ"]["Excess CAGR"] = f"{portfolio_cagr - qqq_cagr:+.2%}"
 
 # === Final JSON Output ===
 data_date = portfolio_returns.index[-1].strftime('%Y-%m-%d')  # last trading day in the data
 output = {
     "portfolio_weights": {k: v["weight"] for k, v in portfolio_allocations.items()},
     "metrics": benchmark_metrics,
+    "relative_to_benchmarks": relative,
+    "custom_benchmark": {"name": CUSTOM_BENCH_NAME, "weights": CUSTOM_BENCH_WEIGHTS, "rebalance": "monthly"},
     "metrics_period": {"start": portfolio_returns.index[0].strftime('%Y-%m-%d'), "end": data_date,
                        "risk_free_rate": RISK_FREE_RATE},
     "holdings": holdings,
