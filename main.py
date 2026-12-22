@@ -15,6 +15,10 @@ START_DATE = "2019-01-01"
 END_DATE = (pd.Timestamp.today().normalize() + pd.Timedelta(days=1)).strftime("%Y-%m-%d")
 INITIAL_INVESTMENT = 100000  # USD
 RISK_FREE_RATE = 0.03  # annual, used for the Sharpe ratio
+
+# Custom policy benchmark: 80% equity / 20% fixed income, rebalanced monthly
+CUSTOM_BENCH_NAME = "80/20 Equity/FI"
+CUSTOM_BENCH_WEIGHTS = {"SPY": 0.80, "AGG": 0.20}  # SPY = US equity, AGG = US aggregate bonds
 ROLLING_WINDOW = 126  # ~6 months
 
 # Portfolio tickers and weights
@@ -66,7 +70,7 @@ portfolio_returns = portfolio_values.pct_change().dropna()
 # -----------------------------
 # BENCHMARK DATA
 # -----------------------------
-bench_raw = yf.download(["QQQ", "SPY", "ESGU"], start=START_DATE, end=END_DATE, auto_adjust=False)
+bench_raw = yf.download(["QQQ", "SPY", "ESGU", "AGG"], start=START_DATE, end=END_DATE, auto_adjust=False)
 
 # Handle MultiIndex or single-level columns
 if isinstance(bench_raw.columns, pd.MultiIndex):
@@ -76,6 +80,23 @@ if isinstance(bench_raw.columns, pd.MultiIndex):
         bench_data = bench_raw["Close"].dropna()
 else:
     bench_data = bench_raw.dropna()
+
+def blended_benchmark(prices, weights):
+    """Value series (starts at 1.0) of a fixed-weight mix, rebalanced at each month start."""
+    rets = prices[list(weights)].pct_change().fillna(0)
+    w = pd.Series(weights)
+    pieces, start_val = [], 1.0
+    for _, month in rets.groupby(rets.index.to_period("M")):
+        vals = (1 + month).cumprod().mul(w, axis=1).sum(axis=1) * start_val
+        pieces.append(vals)
+        start_val = vals.iloc[-1]
+    return pd.concat(pieces)
+
+
+# Start the custom benchmark on the portfolio's first date, at the same price scale as SPY
+bench_data = bench_data.loc[bench_data.index >= portfolio_values.index[0]].copy()
+bench_data[CUSTOM_BENCH_NAME] = blended_benchmark(bench_data, CUSTOM_BENCH_WEIGHTS) * bench_data["SPY"].iloc[0]
+BENCHMARKS = ["QQQ", "SPY", "ESGU", CUSTOM_BENCH_NAME]
 
 # -----------------------------
 # PERFORMANCE SNAPSHOT
@@ -87,7 +108,7 @@ arrow = "↑" if daily_change_pct > 0 else "↓"
 color_daily = "#28a745" if daily_change_pct > 0 else "#dc3545"
 
 bench_daily = {}
-for b in bench_data.columns:
+for b in BENCHMARKS:
     bench_daily[b] = ((bench_data[b].iloc[-1] - bench_data[b].iloc[-2]) / bench_data[b].iloc[-2]) * 100
 
 # -----------------------------
@@ -110,9 +131,6 @@ def fmt_metrics(m):
     return [f"{cagr*100:.2f}%", f"{vol*100:.2f}%", f"{sharpe:.2f}", f"{mdd*100:.2f}%"]
 
 
-# Benchmarks measured over the same dates as the portfolio
-bench_data = bench_data.loc[bench_data.index >= portfolio_values.index[0]]
-
 cagr, volatility, sharpe, max_drawdown = series_metrics(portfolio_values)
 
 metrics = pd.DataFrame({
@@ -120,7 +138,28 @@ metrics = pd.DataFrame({
     "QQQ": fmt_metrics(series_metrics(bench_data["QQQ"])),
     "SPY": fmt_metrics(series_metrics(bench_data["SPY"])),
     "ESGU": fmt_metrics(series_metrics(bench_data["ESGU"])),
+    CUSTOM_BENCH_NAME: fmt_metrics(series_metrics(bench_data[CUSTOM_BENCH_NAME])),
 }, index=["CAGR", "Volatility", f"Sharpe Ratio (rf {RISK_FREE_RATE:.0%})", "Max Drawdown"])
+
+
+def relative_metrics(port_values, bench_values):
+    """Portfolio vs benchmark: excess CAGR, beta, tracking error, information ratio, Jensen's alpha."""
+    both = pd.concat([port_values, bench_values], axis=1, sort=True).dropna()
+    rp, rb = both.iloc[:, 0].pct_change().dropna(), both.iloc[:, 1].pct_change().dropna()
+    beta = rp.cov(rb) / rb.var()
+    active = rp - rb
+    te = active.std() * np.sqrt(252)
+    info_ratio = (active.mean() * 252) / te
+    rf_d = RISK_FREE_RATE / 252
+    alpha = ((rp - rf_d) - beta * (rb - rf_d)).mean() * 252
+    excess_cagr = series_metrics(both.iloc[:, 0])[0] - series_metrics(both.iloc[:, 1])[0]
+    corr = rp.corr(rb)
+    return [f"{excess_cagr*100:+.2f}%", f"{beta:.2f}", f"{corr:.2f}", f"{te*100:.2f}%", f"{info_ratio:.2f}", f"{alpha*100:+.2f}%"]
+
+
+relative = pd.DataFrame(
+    {b: relative_metrics(portfolio_values, bench_data[b]) for b in [CUSTOM_BENCH_NAME, "SPY", "QQQ"]},
+    index=["Excess CAGR", "Beta", "Correlation", "Tracking Error", "Information Ratio", "Jensen's Alpha (ann.)"])
 
 # -----------------------------
 # MULTI-TIMEFRAME COMPARISON
@@ -146,7 +185,7 @@ timeframes = {
 
 comparison = pd.DataFrame(index=timeframes.keys())
 comparison["Portfolio"] = [calc_return(portfolio_values, d) for d in timeframes.values()]
-for b in ["QQQ", "SPY", "ESGU"]:
+for b in BENCHMARKS:
     comparison[b] = [calc_return(bench_data[b], d) for d in timeframes.values()]
 
 # FIX: use map() instead of applymap (removes deprecation warning)
@@ -209,9 +248,10 @@ plt.close()
 # Portfolio vs Benchmarks growth
 plt.figure(figsize=(10, 6))
 base_val = portfolio_values.iloc[0]
-plt.plot(portfolio_values / base_val * 100000, label="Portfolio")
-for b in ["QQQ", "SPY", "ESGU"]:
-    plt.plot(bench_data[b] / bench_data[b].iloc[0] * 100000, label=b)
+plt.plot(portfolio_values / base_val * 100000, label="Portfolio", linewidth=2)
+for b in BENCHMARKS:
+    style = {"linestyle": "--", "color": "black"} if b == CUSTOM_BENCH_NAME else {}
+    plt.plot(bench_data[b] / bench_data[b].iloc[0] * 100000, label=b, **style)
 plt.title("Portfolio vs Benchmarks ($ Growth)")
 plt.ylabel("Value ($)")
 plt.legend()
@@ -248,7 +288,7 @@ perf_html = f"""
 <div style="padding:10px;background:#f1f3f5;border-radius:10px;margin-bottom:20px;">
 <h2>Current Portfolio Value: ${last_val:,.2f} <span style="color:{color_daily};">{arrow} {daily_change_pct:.2f}%</span></h2>
 <p>Market data as of {last_date:%d %b %Y} (latest close). Period since {portfolio_values.index[0]:%d %b %Y}.</p>
-<p>QQQ daily: {bench_daily['QQQ']:.2f}% | SPY daily: {bench_daily['SPY']:.2f}% | ESGU daily: {bench_daily['ESGU']:.2f}%</p>
+<p>{' | '.join(f"{b} daily: {bench_daily[b]:.2f}%" for b in BENCHMARKS)}</p>
 </div>
 """
 
@@ -285,6 +325,10 @@ html_content = f"""
 
     <h2>Portfolio vs Benchmarks (Metrics)</h2>
     {metrics.to_html(classes="data", header=True)}
+
+    <h2>Portfolio vs Benchmarks (Relative)</h2>
+    <p>Custom benchmark: {CUSTOM_BENCH_NAME} = {' + '.join(f"{w:.0%} {t}" for t, w in CUSTOM_BENCH_WEIGHTS.items())}, rebalanced monthly.</p>
+    {relative.to_html(classes="data", header=True)}
 
     <h2>Multi-Timeframe Performance (%)</h2>
     {comparison.to_html(classes="data", header=True)}
