@@ -19,21 +19,28 @@
   },
   "metrics": {
     "Portfolio": {
-      "Total Return": "74.98%",
-      "CAGR": "20.50%",
+      "Total Return": "89.61%",
+      "CAGR": "13.78%",
       "Max Drawdown": "-38.34%",
-      "Sharpe Ratio": "0.55"
+      "Sharpe Ratio": "0.50"
     },
     "QQQ": {
-      "Total Return": "61.85%",
-      "CAGR": "17.41%",
-      "Max Drawdown": "-33.97%"
+      "Total Return": "73.66%",
+      "CAGR": "11.78%",
+      "Max Drawdown": "-33.97%",
+      "Sharpe Ratio": "0.46"
     },
     "SPY": {
-      "Total Return": "55.55%",
-      "CAGR": "15.87%",
-      "Max Drawdown": "-24.47%"
+      "Total Return": "62.76%",
+      "CAGR": "10.33%",
+      "Max Drawdown": "-24.47%",
+      "Sharpe Ratio": "0.48"
     }
+  },
+  "metrics_period": {
+    "start": "2022-01-04",
+    "end": "2026-12-18",
+    "risk_free_rate": 0.03
   },
   "holdings": [
     {
@@ -42,7 +49,8 @@
       "weight": "5.56%",
       "quantity": 27.35,
       "initial_price": 203.14,
-      "last_price": 382.8,
+      "last_price": 398.15,
+      "price_date": "2026-12-18",
       "news": "<a href=\"https://timesofindia.indiatimes.com/toi-blogs/opinion-desk/post-scriptdekh-raha-hai-binod-the-phulera-lexicon/articleshow/136591192.cms\" target=\"_blank\">POST SCRIPT|Dekh Raha Hai, Binod: The Phulera Lexicon</a>"
     },
     {
@@ -51,8 +59,9 @@
       "weight": "4.44%",
       "quantity": 75.09,
       "initial_price": 59.19,
-      "last_price": 154.41,
-      "news": "<a href=\"https://aws.amazon.com/blogs/big-data/transform-data-lakes-in-place-with-amazon-redshift-and-apache-iceberg-v3/\" target=\"_blank\">Transform data lakes in place with Amazon Redshift and Apache Iceberg v3</a>"
+      "last_price": 162.52,
+      "price_date": "2026-12-18",
+      "news": "<a href=\"https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014935\" target=\"_blank\">Post-elimination trachoma surveillance and integration into primary health care systems: A scoping review</a>"
     },
     {
       "ticker": "HON",
@@ -60,8 +69,9 @@
       "weight": "4.44%",
       "quantity": 29.71,
       "initial_price": 149.62,
-      "last_price": 224.17,
-      "news": "<a href=\"https://www.designboom.com/design/transportation-design-journey-destination-trains-airplanes/\" target=\"_blank\">what if we designed transportation around the journey, not the destination?</a>"
+      "last_price": 227.5,
+      "price_date": "2026-12-18",
+      "news": "<a href=\"https://punchng.com/ogun-vows-fresh-crackdown-on-land-grabbers/\" target=\"_blank\">Ogun vows fresh crackdown on land grabbers</a>"
     },
     {
       "ticker": "MSFT",
@@ -69,8 +79,9 @@
       "weight": "7.78%",
       "quantity": 38.5,
       "initial_price": 202.0,
-      "last_price": 428.19,
-      "news": "<a href=\"https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html\" target=\"_blank\">Wall Street's new overnight trading helped Nvidia claw back nearly $80 billion</a>"
+      "last_price": 452.15,
+      "price_date": "2026-12-18",
+      "news": "<a href=\"https://www.zerohedge.com/markets/futures-surge-ai-deal-blitz-ahead-lutnick-grilling-and-micron-earnings-boe-surprises-hold\" target=\"_blank\">Futures Surge On AI Deal Blitz Ahead Of Lutnick Grilling And Micron Earnings; BOE Surprises With Hold</a>"
     },
     {
       "ticker": "NVDA",
@@ -78,8 +89,9 @@
       "weight": "7.78%",
       "quantity": 576.56,
       "initial_price": 13.49,
-      "last_price": 123.62,
-      "news": "<a href=\"https://biztoc.com/x/51185c5053623f86\" target=\"_blank\">Nvidia \u201cHas Its Problems Right Now. Broadcom Does Not,\u201d per Stephanie Link. Is It Time to Switch?</a>"
+      "last_price": 141.22,
+      "price_date": "2026-12-18",
+      "news": "<a href=\"https://www.zerohedge.com/markets/futures-surge-ai-deal-blitz-ahead-lutnick-grilling-and-micron-earnings-boe-surprises-hold\" target=\"_blank\">Futures Surge On AI Deal Blitz Ahead Of Lutnick Grilling And Micron Earnings; BOE Surprises With Hold</a>"
     },
     {
       "ticker": "PLTR",
@@ -87,7 +99,8 @@
       "weight": "4.44%",
       "quantity": 467.84,
       "initial_price": 9.5,
-      "last_price": 175.89,
+      "last_price": 204.26,
+      "price_date": "2026-12-18",
       "news": "<a href=\"https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-29\" target=\"_blank\">WER101-29</a>"
     },
     {
@@ -96,7 +109,8 @@
       "weight": "4.44%",
       "quantity": 32.37,
       "initial_price": 137.32,
-      "last_price": 227.34,
+      "last_price": 255.14,
+      "price_date": "2026-12-18",
       "news": "No news available"
     },
     {
@@ -105,7 +119,8 @@
       "weight": "3.33%",
       "quantity": 54.05,
       "initial_price": 61.67,
-      "last_price": 45.79,
+      "last_price": 49.33,
+      "price_date": "2026-12-18",
       "news": "No news available"
     },
     {
@@ -114,7 +129,8 @@
       "weight": "4.44%",
       "quantity": 77.92,
       "initial_price": 57.04,
-      "last_price": 297.27,
+      "last_price": 328.26,
+      "price_date": "2026-12-18",
       "news": "<a href=\"https://fortune.com/2026/11/27/best-stocks-to-invest-in-2027-five-market-trends-ai-interest-rates-weight-loss-drugs-solar-energy/\" target=\"_blank\">5 trends that will define 2027\u2014and how to invest in them</a>"
     },
     {
@@ -123,8 +139,9 @@
       "weight": "3.33%",
       "quantity": 13.28,
       "initial_price": 251.0,
-      "last_price": 278.1,
-      "news": "<a href=\"https://www.lifesciencesworld.com/what-do-you-finish-a-bird-feeder-with/\" target=\"_blank\">What do you finish a bird feeder with?</a>"
+      "last_price": 294.88,
+      "price_date": "2026-12-18",
+      "news": "<a href=\"https://www.lifesciencesworld.com/how-many-crabs-went-missing-in-alaska/\" target=\"_blank\">How many crabs went missing in Alaska?</a>"
     },
     {
       "ticker": "SSYS",
@@ -132,7 +149,8 @@
       "weight": "3.33%",
       "quantity": 267.31,
       "initial_price": 12.47,
-      "last_price": 4.99,
+      "last_price": 5.26,
+      "price_date": "2026-12-18",
       "news": "No news available"
     },
     {
@@ -141,8 +159,9 @@
       "weight": "2.22%",
       "quantity": 452.59,
       "initial_price": 4.91,
-      "last_price": 1.22,
-      "news": "<a href=\"https://pypi.org/project/mofinopt/\" target=\"_blank\">mofinopt added to PyPI</a>"
+      "last_price": 1.32,
+      "price_date": "2026-12-18",
+      "news": "<a href=\"https://thechronicle.com.gh/feeding-yourself-to-death-knust-researchers-say-ddt-have-been-found-in-vegetables-and-carbohydrates-we-eat/\" target=\"_blank\">Feeding Yourself To Death \u2026KNUST Researchers Say DDT Have Been Found In Vegetables And Carbohydrates We Eat</a>"
     },
     {
       "ticker": "ROBO",
@@ -150,7 +169,8 @@
       "weight": "16.67%",
       "quantity": 349.31,
       "initial_price": 47.71,
-      "last_price": 65.94,
+      "last_price": 71.23,
+      "price_date": "2026-12-18",
       "news": "<a href=\"https://www.edf.org/media/report-us-fast-public-electric-vehicle-chargers-track-triple-2030-though-federal-support\" target=\"_blank\">Report: U.S. fast public electric vehicle chargers on track to triple by 2030, though federal support remains crucial</a>"
     },
     {
@@ -159,7 +179,8 @@
       "weight": "11.11%",
       "quantity": 113.92,
       "initial_price": 97.53,
-      "last_price": 129.36,
+      "last_price": 148.74,
+      "price_date": "2026-12-18",
       "news": "<a href=\"https://www.naturalnews.com/2026-12-12-deepseek-reportedly-aiming-bigger-valuation-shanghai-ipo.html\" target=\"_blank\">DeepSeek Reportedly Aiming for Bigger Valuation Amid Planned Shanghai IPO</a>"
     },
     {
@@ -168,7 +189,8 @@
       "weight": "11.11%",
       "quantity": 155.38,
       "initial_price": 71.51,
-      "last_price": 152.91,
+      "last_price": 159.27,
+      "price_date": "2026-12-18",
       "news": "No news available"
     },
     {
@@ -177,11 +199,13 @@
       "weight": "5.56%",
       "quantity": 320.03,
       "initial_price": 17.36,
-      "last_price": 14.43,
+      "last_price": 14.89,
+      "price_date": "2026-12-18",
       "news": "No news available"
     }
   ],
-  "last_updated": "2026-12-14T16:00:00+00:00",
-  "data_date": "2026-12-14",
-  "chart_path": "charts/portfolio_vs_benchmarks.png"
+  "missing_prices": [],
+  "last_updated": "2026-12-21T06:01:59+00:00",
+  "data_date": "2026-12-18",
+  "chart_path": "charts/portfolio_growth_since_2022.png"
 }
