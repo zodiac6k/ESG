@@ -19,54 +19,54 @@
   },
   "metrics": {
     "Portfolio": {
-      "Total Return": "87.61%",
-      "CAGR": "13.50%",
+      "Total Return": "90.42%",
+      "CAGR": "13.83%",
       "Max Drawdown": "-38.34%",
-      "Sharpe Ratio": "0.49"
+      "Sharpe Ratio": "0.50"
     },
     "QQQ": {
-      "Total Return": "73.80%",
-      "CAGR": "11.76%",
+      "Total Return": "74.72%",
+      "CAGR": "11.87%",
       "Max Drawdown": "-33.97%",
-      "Sharpe Ratio": "0.46"
+      "Sharpe Ratio": "0.47"
     },
     "SPY": {
-      "Total Return": "64.34%",
-      "CAGR": "10.51%",
+      "Total Return": "65.63%",
+      "CAGR": "10.68%",
       "Max Drawdown": "-24.47%",
-      "Sharpe Ratio": "0.49"
+      "Sharpe Ratio": "0.50"
     },
     "80/20 Equity/FI": {
-      "Total Return": "49.76%",
-      "CAGR": "8.46%",
+      "Total Return": "50.71%",
+      "CAGR": "8.60%",
       "Max Drawdown": "-22.42%",
-      "Sharpe Ratio": "0.43"
+      "Sharpe Ratio": "0.44"
     }
   },
   "relative_to_benchmarks": {
     "80/20 Equity/FI": {
       "Beta": "1.77",
       "Correlation": "0.91",
-      "Tracking Error": "15.96%",
+      "Tracking Error": "15.95%",
       "Information Ratio": "0.47",
-      "Jensen's Alpha": "+2.89%",
-      "Excess CAGR": "+5.04%"
+      "Jensen's Alpha": "+2.73%",
+      "Excess CAGR": "+5.23%"
     },
     "SPY": {
-      "Beta": "1.45",
+      "Beta": "1.44",
       "Correlation": "0.91",
-      "Tracking Error": "13.80%",
+      "Tracking Error": "13.79%",
       "Information Ratio": "0.37",
-      "Jensen's Alpha": "+1.42%",
-      "Excess CAGR": "+2.99%"
+      "Jensen's Alpha": "+1.26%",
+      "Excess CAGR": "+3.15%"
     },
     "QQQ": {
       "Beta": "1.10",
       "Correlation": "0.95",
-      "Tracking Error": "9.41%",
-      "Information Ratio": "0.30",
-      "Jensen's Alpha": "+1.70%",
-      "Excess CAGR": "+1.74%"
+      "Tracking Error": "9.40%",
+      "Information Ratio": "0.29",
+      "Jensen's Alpha": "+1.61%",
+      "Excess CAGR": "+1.95%"
     }
   },
   "custom_benchmark": {
@@ -79,7 +79,7 @@
   },
   "metrics_period": {
     "start": "2022-01-04",
-    "end": "2026-12-22",
+    "end": "2026-12-24",
     "risk_free_rate": 0.03
   },
   "holdings": [
@@ -89,8 +89,8 @@
       "weight": "5.56%",
       "quantity": 27.35,
       "initial_price": 203.14,
-      "last_price": 402.88,
-      "price_date": "2026-12-23",
+      "last_price": 404.33,
+      "price_date": "2026-12-24",
       "news": "<a href=\"https://timesofindia.indiatimes.com/toi-blogs/opinion-desk/post-scriptdekh-raha-hai-binod-the-phulera-lexicon/articleshow/136591192.cms\" target=\"_blank\">POST SCRIPT|Dekh Raha Hai, Binod: The Phulera Lexicon</a>"
     },
     {
@@ -99,9 +99,9 @@
       "weight": "4.44%",
       "quantity": 75.09,
       "initial_price": 59.19,
-      "last_price": 164.4,
-      "price_date": "2026-12-23",
-      "news": "<a href=\"https://www.databricks.com/blog/insights-powered-diagnostics\" target=\"_blank\">Insights Powered by Diagnostics</a>"
+      "last_price": 164.39,
+      "price_date": "2026-12-24",
+      "news": "<a href=\"https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/\" target=\"_blank\">Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context</a>"
     },
     {
       "ticker": "HON",
@@ -109,9 +109,9 @@
       "weight": "4.44%",
       "quantity": 29.71,
       "initial_price": 149.62,
-      "last_price": 231.82,
-      "price_date": "2026-12-23",
-      "news": "<a href=\"https://www.gov.uk/government/news/six-new-trustees-appointed-to-the-british-museum-board\" target=\"_blank\">Six new Trustees appointed to The British Museum Board</a>"
+      "last_price": 234.48,
+      "price_date": "2026-12-24",
+      "news": "<a href=\"https://punchng.com/from-nelfund-to-national-assembly-library/\" target=\"_blank\">From NELFUND to National Assembly Library</a>"
     },
     {
       "ticker": "MSFT",
@@ -119,9 +119,9 @@
       "weight": "7.78%",
       "quantity": 38.5,
       "initial_price": 202.0,
-      "last_price": 460.21,
-      "price_date": "2026-12-23",
-      "news": "<a href=\"https://www.zerohedge.com/markets/futures-extend-ai-rebound-googles-gemini-helium-wows-anthropic-stumbles-nasdaq-100\" target=\"_blank\">Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100</a>"
+      "last_price": 466.63,
+      "price_date": "2026-12-24",
+      "news": "<a href=\"https://www.zerohedge.com/markets/futures-edge-higher-trump-dithers-chip-curbs-oil-slides-ahead-pce\" target=\"_blank\">Futures Edge Higher As Trump Dithers On Chip Curbs, Oil Slides Ahead Of PCE</a>"
     },
     {
       "ticker": "NVDA",
@@ -129,9 +129,9 @@
       "weight": "7.78%",
       "quantity": 576.56,
       "initial_price": 13.49,
-      "last_price": 140.81,
-      "price_date": "2026-12-23",
-      "news": "<a href=\"https://www.zerohedge.com/markets/sp-downgrades-nvidia-aa-outlook-negative-cds-asks-what-took-so-long\" target=\"_blank\">S&P Downgrades Nvidia To AA-, Outlook Negative; CDS Asks What Took So Long</a>"
+      "last_price": 141.83,
+      "price_date": "2026-12-24",
+      "news": "<a href=\"https://www.zerohedge.com/markets/futures-edge-higher-trump-dithers-chip-curbs-oil-slides-ahead-pce\" target=\"_blank\">Futures Edge Higher As Trump Dithers On Chip Curbs, Oil Slides Ahead Of PCE</a>"
     },
     {
       "ticker": "PLTR",
@@ -139,8 +139,8 @@
       "weight": "4.44%",
       "quantity": 467.84,
       "initial_price": 9.5,
-      "last_price": 205.75,
-      "price_date": "2026-12-22",
+      "last_price": 208.16,
+      "price_date": "2026-12-24",
       "news": "<a href=\"https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-29\" target=\"_blank\">WER101-29</a>"
     },
     {
@@ -149,8 +149,8 @@
       "weight": "4.44%",
       "quantity": 32.37,
       "initial_price": 137.32,
-      "last_price": 253.46,
-      "price_date": "2026-12-22",
+      "last_price": 259.64,
+      "price_date": "2026-12-24",
       "news": "No news available"
     },
     {
@@ -159,8 +159,8 @@
       "weight": "3.33%",
       "quantity": 54.05,
       "initial_price": 61.67,
-      "last_price": 48.68,
-      "price_date": "2026-12-23",
+      "last_price": 48.78,
+      "price_date": "2026-12-24",
       "news": "No news available"
     },
     {
@@ -169,8 +169,8 @@
       "weight": "4.44%",
       "quantity": 77.92,
       "initial_price": 57.04,
-      "last_price": 302.12,
-      "price_date": "2026-12-23",
+      "last_price": 297.52,
+      "price_date": "2026-12-24",
       "news": "<a href=\"https://www.zerohedge.com/markets/which-td-cowens-70-best-ideas-still-has-room-we-ran-numbers\" target=\"_blank\">Which Of TD Cowen's 70 'Best Ideas' Still Has Room? We Ran The Numbers</a>"
     },
     {
@@ -179,9 +179,9 @@
       "weight": "3.33%",
       "quantity": 13.28,
       "initial_price": 251.0,
-      "last_price": 294.59,
-      "price_date": "2026-12-22",
-      "news": "<a href=\"https://www.lifesciencesworld.com/what-time-of-day-do-deer-roam/\" target=\"_blank\">What time of day do deer roam?</a>"
+      "last_price": 298.45,
+      "price_date": "2026-12-24",
+      "news": "<a href=\"https://www.lifesciencesworld.com/where-do-cougars-sleep/\" target=\"_blank\">Where do cougars sleep?</a>"
     },
     {
       "ticker": "SSYS",
@@ -189,8 +189,8 @@
       "weight": "3.33%",
       "quantity": 267.31,
       "initial_price": 12.47,
-      "last_price": 5.32,
-      "price_date": "2026-12-23",
+      "last_price": 5.2,
+      "price_date": "2026-12-24",
       "news": "No news available"
     },
     {
@@ -199,8 +199,8 @@
       "weight": "2.22%",
       "quantity": 452.59,
       "initial_price": 4.91,
-      "last_price": 1.42,
-      "price_date": "2026-12-23",
+      "last_price": 1.36,
+      "price_date": "2026-12-24",
       "news": "<a href=\"https://thechronicle.com.gh/feeding-yourself-to-death-knust-researchers-say-ddt-have-been-found-in-vegetables-and-carbohydrates-we-eat/\" target=\"_blank\">Feeding Yourself To Death \u2026KNUST Researchers Say DDT Have Been Found In Vegetables And Carbohydrates We Eat</a>"
     },
     {
@@ -209,8 +209,8 @@
       "weight": "16.67%",
       "quantity": 349.31,
       "initial_price": 47.71,
-      "last_price": 71.31,
-      "price_date": "2026-12-22",
+      "last_price": 72.95,
+      "price_date": "2026-12-24",
       "news": "<a href=\"https://www.edf.org/media/report-us-fast-public-electric-vehicle-chargers-track-triple-2030-though-federal-support\" target=\"_blank\">Report: U.S. fast public electric vehicle chargers on track to triple by 2030, though federal support remains crucial</a>"
     },
     {
@@ -219,8 +219,8 @@
       "weight": "11.11%",
       "quantity": 113.92,
       "initial_price": 97.53,
-      "last_price": 143.13,
-      "price_date": "2026-12-23",
+      "last_price": 141.76,
+      "price_date": "2026-12-24",
       "news": "<a href=\"https://www.naturalnews.com/2026-12-12-deepseek-reportedly-aiming-bigger-valuation-shanghai-ipo.html\" target=\"_blank\">DeepSeek Reportedly Aiming for Bigger Valuation Amid Planned Shanghai IPO</a>"
     },
     {
@@ -229,8 +229,8 @@
       "weight": "11.11%",
       "quantity": 155.38,
       "initial_price": 71.51,
-      "last_price": 159.54,
-      "price_date": "2026-12-22",
+      "last_price": 161.99,
+      "price_date": "2026-12-24",
       "news": "No news available"
     },
     {
@@ -239,13 +239,13 @@
       "weight": "5.56%",
       "quantity": 320.03,
       "initial_price": 17.36,
-      "last_price": 14.88,
-      "price_date": "2026-12-23",
+      "last_price": 14.95,
+      "price_date": "2026-12-24",
       "news": "No news available"
     }
   ],
   "missing_prices": [],
-  "last_updated": "2026-12-24T06:33:32+00:00",
-  "data_date": "2026-12-22",
+  "last_updated": "2026-12-25T06:44:41+00:00",
+  "data_date": "2026-12-24",
   "chart_path": "charts/portfolio_growth_since_2022.png"
 }
