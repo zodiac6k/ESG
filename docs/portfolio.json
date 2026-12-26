@@ -181,7 +181,7 @@
       "initial_price": 251.0,
       "last_price": 298.45,
       "price_date": "2026-12-24",
-      "news": "<a href=\"https://www.lifesciencesworld.com/where-do-cougars-sleep/\" target=\"_blank\">Where do cougars sleep?</a>"
+      "news": "<a href=\"https://www.geographyrealm.com/using-christmas-trees-for-habitat-restoration/\" target=\"_blank\">Using Christmas Trees for Habitat Restoration</a>"
     },
     {
       "ticker": "SSYS",
@@ -245,7 +245,7 @@
     }
   ],
   "missing_prices": [],
-  "last_updated": "2026-12-25T06:44:41+00:00",
+  "last_updated": "2026-12-26T06:27:22+00:00",
   "data_date": "2026-12-24",
   "chart_path": "charts/portfolio_growth_since_2022.png"
 }
