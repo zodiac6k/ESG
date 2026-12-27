@@ -181,7 +181,7 @@
       "initial_price": 251.0,
       "last_price": 298.45,
       "price_date": "2026-12-24",
-      "news": "<a href=\"https://www.geographyrealm.com/using-christmas-trees-for-habitat-restoration/\" target=\"_blank\">Using Christmas Trees for Habitat Restoration</a>"
+      "news": "<a href=\"https://www.lifesciencesworld.com/what-animal-leaves-footprints-in-a-straight-line/\" target=\"_blank\">What animal leaves footprints in a straight line?</a>"
     },
     {
       "ticker": "SSYS",
@@ -245,7 +245,7 @@
     }
   ],
   "missing_prices": [],
-  "last_updated": "2026-12-26T06:27:22+00:00",
+  "last_updated": "2026-12-27T06:17:44+00:00",
   "data_date": "2026-12-24",
   "chart_path": "charts/portfolio_growth_since_2022.png"
 }
