@@ -19,26 +19,26 @@
   },
   "metrics": {
     "Portfolio": {
-      "Total Return": "90.42%",
-      "CAGR": "13.83%",
+      "Total Return": "90.82%",
+      "CAGR": "13.84%",
       "Max Drawdown": "-38.34%",
       "Sharpe Ratio": "0.50"
     },
     "QQQ": {
-      "Total Return": "74.72%",
-      "CAGR": "11.87%",
+      "Total Return": "74.17%",
+      "CAGR": "11.78%",
       "Max Drawdown": "-33.97%",
-      "Sharpe Ratio": "0.47"
+      "Sharpe Ratio": "0.46"
     },
     "SPY": {
-      "Total Return": "65.63%",
-      "CAGR": "10.68%",
+      "Total Return": "65.26%",
+      "CAGR": "10.60%",
       "Max Drawdown": "-24.47%",
-      "Sharpe Ratio": "0.50"
+      "Sharpe Ratio": "0.49"
     },
     "80/20 Equity/FI": {
-      "Total Return": "50.71%",
-      "CAGR": "8.60%",
+      "Total Return": "50.42%",
+      "CAGR": "8.54%",
       "Max Drawdown": "-22.42%",
       "Sharpe Ratio": "0.44"
     }
@@ -47,26 +47,26 @@
     "80/20 Equity/FI": {
       "Beta": "1.77",
       "Correlation": "0.91",
-      "Tracking Error": "15.95%",
-      "Information Ratio": "0.47",
-      "Jensen's Alpha": "+2.73%",
-      "Excess CAGR": "+5.23%"
+      "Tracking Error": "15.94%",
+      "Information Ratio": "0.48",
+      "Jensen's Alpha": "+2.84%",
+      "Excess CAGR": "+5.31%"
     },
     "SPY": {
       "Beta": "1.44",
       "Correlation": "0.91",
-      "Tracking Error": "13.79%",
-      "Information Ratio": "0.37",
-      "Jensen's Alpha": "+1.26%",
-      "Excess CAGR": "+3.15%"
+      "Tracking Error": "13.78%",
+      "Information Ratio": "0.38",
+      "Jensen's Alpha": "+1.37%",
+      "Excess CAGR": "+3.24%"
     },
     "QQQ": {
       "Beta": "1.10",
       "Correlation": "0.95",
       "Tracking Error": "9.40%",
-      "Information Ratio": "0.29",
-      "Jensen's Alpha": "+1.61%",
-      "Excess CAGR": "+1.95%"
+      "Information Ratio": "0.31",
+      "Jensen's Alpha": "+1.73%",
+      "Excess CAGR": "+2.07%"
     }
   },
   "custom_benchmark": {
@@ -79,7 +79,7 @@
   },
   "metrics_period": {
     "start": "2022-01-04",
-    "end": "2026-12-24",
+    "end": "2026-12-28",
     "risk_free_rate": 0.03
   },
   "holdings": [
@@ -89,8 +89,8 @@
       "weight": "5.56%",
       "quantity": 27.35,
       "initial_price": 203.14,
-      "last_price": 404.33,
-      "price_date": "2026-12-24",
+      "last_price": 404.94,
+      "price_date": "2026-12-28",
       "news": "<a href=\"https://timesofindia.indiatimes.com/toi-blogs/opinion-desk/post-scriptdekh-raha-hai-binod-the-phulera-lexicon/articleshow/136591192.cms\" target=\"_blank\">POST SCRIPT|Dekh Raha Hai, Binod: The Phulera Lexicon</a>"
     },
     {
@@ -99,8 +99,8 @@
       "weight": "4.44%",
       "quantity": 75.09,
       "initial_price": 59.19,
-      "last_price": 164.39,
-      "price_date": "2026-12-24",
+      "last_price": 164.77,
+      "price_date": "2026-12-28",
       "news": "<a href=\"https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/\" target=\"_blank\">Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context</a>"
     },
     {
@@ -109,9 +109,9 @@
       "weight": "4.44%",
       "quantity": 29.71,
       "initial_price": 149.62,
-      "last_price": 234.48,
-      "price_date": "2026-12-24",
-      "news": "<a href=\"https://punchng.com/from-nelfund-to-national-assembly-library/\" target=\"_blank\">From NELFUND to National Assembly Library</a>"
+      "last_price": 234.9,
+      "price_date": "2026-12-28",
+      "news": "<a href=\"https://punchng.com/lagos-speaker-demands-stronger-budget-oversight-accountability/\" target=\"_blank\">Lagos speaker demands stronger budget oversight, accountability</a>"
     },
     {
       "ticker": "MSFT",
@@ -119,8 +119,8 @@
       "weight": "7.78%",
       "quantity": 38.5,
       "initial_price": 202.0,
-      "last_price": 466.63,
-      "price_date": "2026-12-24",
+      "last_price": 463.73,
+      "price_date": "2026-12-28",
       "news": "<a href=\"https://www.zerohedge.com/markets/futures-edge-higher-trump-dithers-chip-curbs-oil-slides-ahead-pce\" target=\"_blank\">Futures Edge Higher As Trump Dithers On Chip Curbs, Oil Slides Ahead Of PCE</a>"
     },
     {
@@ -129,9 +129,9 @@
       "weight": "7.78%",
       "quantity": 576.56,
       "initial_price": 13.49,
-      "last_price": 141.83,
-      "price_date": "2026-12-24",
-      "news": "<a href=\"https://www.zerohedge.com/markets/futures-edge-higher-trump-dithers-chip-curbs-oil-slides-ahead-pce\" target=\"_blank\">Futures Edge Higher As Trump Dithers On Chip Curbs, Oil Slides Ahead Of PCE</a>"
+      "last_price": 141.85,
+      "price_date": "2026-12-28",
+      "news": "<a href=\"https://github.com/aw3703/edgar-xray\" target=\"_blank\">Show HN: Edgar-xray \u2013 Zero-dep Python SEC EDGAR XBRL and 10-K audit CLI</a>"
     },
     {
       "ticker": "PLTR",
@@ -139,8 +139,8 @@
       "weight": "4.44%",
       "quantity": 467.84,
       "initial_price": 9.5,
-      "last_price": 208.16,
-      "price_date": "2026-12-24",
+      "last_price": 206.82,
+      "price_date": "2026-12-28",
       "news": "<a href=\"https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-29\" target=\"_blank\">WER101-29</a>"
     },
     {
@@ -149,8 +149,8 @@
       "weight": "4.44%",
       "quantity": 32.37,
       "initial_price": 137.32,
-      "last_price": 259.64,
-      "price_date": "2026-12-24",
+      "last_price": 259.28,
+      "price_date": "2026-12-28",
       "news": "No news available"
     },
     {
@@ -159,8 +159,8 @@
       "weight": "3.33%",
       "quantity": 54.05,
       "initial_price": 61.67,
-      "last_price": 48.78,
-      "price_date": "2026-12-24",
+      "last_price": 49.18,
+      "price_date": "2026-12-28",
       "news": "No news available"
     },
     {
@@ -169,8 +169,8 @@
       "weight": "4.44%",
       "quantity": 77.92,
       "initial_price": 57.04,
-      "last_price": 297.52,
-      "price_date": "2026-12-24",
+      "last_price": 303.99,
+      "price_date": "2026-12-28",
       "news": "<a href=\"https://www.zerohedge.com/markets/which-td-cowens-70-best-ideas-still-has-room-we-ran-numbers\" target=\"_blank\">Which Of TD Cowen's 70 'Best Ideas' Still Has Room? We Ran The Numbers</a>"
     },
     {
@@ -179,9 +179,9 @@
       "weight": "3.33%",
       "quantity": 13.28,
       "initial_price": 251.0,
-      "last_price": 298.45,
-      "price_date": "2026-12-24",
-      "news": "<a href=\"https://www.lifesciencesworld.com/what-are-the-4-ecosystem-cycles/\" target=\"_blank\">What are the 4 ecosystem cycles?</a>"
+      "last_price": 302.31,
+      "price_date": "2026-12-28",
+      "news": "<a href=\"https://www.lifesciencesworld.com/what-are-2-interesting-facts-about-squirrels/\" target=\"_blank\">What are 2 interesting facts about squirrels?</a>"
     },
     {
       "ticker": "SSYS",
@@ -189,8 +189,8 @@
       "weight": "3.33%",
       "quantity": 267.31,
       "initial_price": 12.47,
-      "last_price": 5.2,
-      "price_date": "2026-12-24",
+      "last_price": 5.39,
+      "price_date": "2026-12-28",
       "news": "No news available"
     },
     {
@@ -199,8 +199,8 @@
       "weight": "2.22%",
       "quantity": 452.59,
       "initial_price": 4.91,
-      "last_price": 1.36,
-      "price_date": "2026-12-24",
+      "last_price": 1.46,
+      "price_date": "2026-12-28",
       "news": "<a href=\"https://thechronicle.com.gh/feeding-yourself-to-death-knust-researchers-say-ddt-have-been-found-in-vegetables-and-carbohydrates-we-eat/\" target=\"_blank\">Feeding Yourself To Death \u2026KNUST Researchers Say DDT Have Been Found In Vegetables And Carbohydrates We Eat</a>"
     },
     {
@@ -209,8 +209,8 @@
       "weight": "16.67%",
       "quantity": 349.31,
       "initial_price": 47.71,
-      "last_price": 72.95,
-      "price_date": "2026-12-24",
+      "last_price": 71.99,
+      "price_date": "2026-12-28",
       "news": "<a href=\"https://www.edf.org/media/report-us-fast-public-electric-vehicle-chargers-track-triple-2030-though-federal-support\" target=\"_blank\">Report: U.S. fast public electric vehicle chargers on track to triple by 2030, though federal support remains crucial</a>"
     },
     {
@@ -219,8 +219,8 @@
       "weight": "11.11%",
       "quantity": 113.92,
       "initial_price": 97.53,
-      "last_price": 141.76,
-      "price_date": "2026-12-24",
+      "last_price": 142.61,
+      "price_date": "2026-12-28",
       "news": "<a href=\"https://www.naturalnews.com/2026-12-12-deepseek-reportedly-aiming-bigger-valuation-shanghai-ipo.html\" target=\"_blank\">DeepSeek Reportedly Aiming for Bigger Valuation Amid Planned Shanghai IPO</a>"
     },
     {
@@ -229,8 +229,8 @@
       "weight": "11.11%",
       "quantity": 155.38,
       "initial_price": 71.51,
-      "last_price": 161.99,
-      "price_date": "2026-12-24",
+      "last_price": 161.67,
+      "price_date": "2026-12-28",
       "news": "No news available"
     },
     {
@@ -239,13 +239,13 @@
       "weight": "5.56%",
       "quantity": 320.03,
       "initial_price": 17.36,
-      "last_price": 14.95,
-      "price_date": "2026-12-24",
+      "last_price": 14.92,
+      "price_date": "2026-12-28",
       "news": "No news available"
     }
   ],
   "missing_prices": [],
-  "last_updated": "2026-12-28T07:12:23+00:00",
-  "data_date": "2026-12-24",
+  "last_updated": "2026-12-29T07:33:05+00:00",
+  "data_date": "2026-12-28",
   "chart_path": "charts/portfolio_growth_since_2022.png"
 }
