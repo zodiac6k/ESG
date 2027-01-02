@@ -85,17 +85,17 @@
   "holdings": [
     {
       "ticker": "ROK",
-      "name": "Rockwell Automation, Inc.",
+      "name": "ROK",
       "weight": "5.56%",
       "quantity": 27.35,
       "initial_price": 203.14,
       "last_price": 390.72,
       "price_date": "2026-12-31",
-      "news": "<a href=\"https://timesofindia.indiatimes.com/toi-blogs/opinion-desk/post-scriptdekh-raha-hai-binod-the-phulera-lexicon/articleshow/136591192.cms\" target=\"_blank\">POST SCRIPT|Dekh Raha Hai, Binod: The Phulera Lexicon</a>"
+      "news": "<a href=\"https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012407\" target=\"_blank\">Spatiotemporal dynamics of protein recruitment during cell wound repair</a>"
     },
     {
       "ticker": "EMR",
-      "name": "Emerson Electric Co.",
+      "name": "EMR",
       "weight": "4.44%",
       "quantity": 75.09,
       "initial_price": 59.19,
@@ -105,17 +105,17 @@
     },
     {
       "ticker": "HON",
-      "name": "Honeywell International Inc.",
+      "name": "HON",
       "weight": "4.44%",
       "quantity": 29.71,
       "initial_price": 149.62,
       "last_price": 227.27,
       "price_date": "2026-12-31",
-      "news": "<a href=\"https://punchng.com/osun-assembly-nurtw-clash-over-motor-park-control/\" target=\"_blank\">Osun Assembly, NURTW clash over motor park control</a>"
+      "news": "<a href=\"https://www.thetidenewsonline.com/2018/12/health-the-governor-wikes-example/\" target=\"_blank\">Health: The Governor Wike\u2019s Example</a>"
     },
     {
       "ticker": "MSFT",
-      "name": "Microsoft Corporation",
+      "name": "MSFT",
       "weight": "7.78%",
       "quantity": 38.5,
       "initial_price": 202.0,
@@ -125,7 +125,7 @@
     },
     {
       "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
+      "name": "NVDA",
       "weight": "7.78%",
       "quantity": 576.56,
       "initial_price": 13.49,
@@ -135,7 +135,7 @@
     },
     {
       "ticker": "PLTR",
-      "name": "Palantir Technologies Inc.",
+      "name": "PLTR",
       "weight": "4.44%",
       "quantity": 467.84,
       "initial_price": 9.5,
@@ -145,7 +145,7 @@
     },
     {
       "ticker": "CRWD",
-      "name": "CrowdStrike Holdings, Inc.",
+      "name": "CRWD",
       "weight": "4.44%",
       "quantity": 32.37,
       "initial_price": 137.32,
@@ -155,7 +155,7 @@
     },
     {
       "ticker": "CGNX",
-      "name": "Cognex Corporation",
+      "name": "CGNX",
       "weight": "3.33%",
       "quantity": 54.05,
       "initial_price": 61.67,
@@ -165,7 +165,7 @@
     },
     {
       "ticker": "AMAT",
-      "name": "Applied Materials, Inc.",
+      "name": "AMAT",
       "weight": "4.44%",
       "quantity": 77.92,
       "initial_price": 57.04,
@@ -175,17 +175,17 @@
     },
     {
       "ticker": "SNOW",
-      "name": "Snowflake Inc.",
+      "name": "SNOW",
       "weight": "3.33%",
       "quantity": 13.28,
       "initial_price": 251.0,
       "last_price": 312.8,
       "price_date": "2026-12-31",
-      "news": "<a href=\"https://www.lifesciencesworld.com/which-bear-only-eats-meat/\" target=\"_blank\">Which bear only eats meat?</a>"
+      "news": "<a href=\"https://www.lifesciencesworld.com/what-are-3-things-deer-need-to-survive/\" target=\"_blank\">What are 3 things deer need to survive?</a>"
     },
     {
       "ticker": "SSYS",
-      "name": "Stratasys Ltd.",
+      "name": "SSYS",
       "weight": "3.33%",
       "quantity": 267.31,
       "initial_price": 12.47,
@@ -195,7 +195,7 @@
     },
     {
       "ticker": "DDD",
-      "name": "3D Systems Corporation",
+      "name": "DDD",
       "weight": "2.22%",
       "quantity": 452.59,
       "initial_price": 4.91,
@@ -205,7 +205,7 @@
     },
     {
       "ticker": "ROBO",
-      "name": "Robo Global Robotics and Automation Index ETF",
+      "name": "ROBO",
       "weight": "16.67%",
       "quantity": 349.31,
       "initial_price": 47.71,
@@ -215,7 +215,7 @@
     },
     {
       "ticker": "SOXX",
-      "name": "iShares Semiconductor ETF",
+      "name": "SOXX",
       "weight": "11.11%",
       "quantity": 113.92,
       "initial_price": 97.53,
@@ -225,7 +225,7 @@
     },
     {
       "ticker": "ESGU",
-      "name": "iShares ESG Aware MSCI USA ETF",
+      "name": "ESGU",
       "weight": "11.11%",
       "quantity": 155.38,
       "initial_price": 71.51,
@@ -235,7 +235,7 @@
     },
     {
       "ticker": "ICLN",
-      "name": "iShares Global Clean Energy ETF",
+      "name": "ICLN",
       "weight": "5.56%",
       "quantity": 320.03,
       "initial_price": 17.36,
@@ -245,7 +245,7 @@
     }
   ],
   "missing_prices": [],
-  "last_updated": "2027-01-01T07:27:35+00:00",
+  "last_updated": "2027-01-02T06:56:34+00:00",
   "data_date": "2026-12-31",
   "chart_path": "charts/portfolio_growth_since_2022.png"
 }
